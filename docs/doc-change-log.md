@@ -1,0 +1,44 @@
+# Documentation Change Log
+
+**Purpose:** Audit trail for living engineering docs (`docs/`, not `doc/userguide/`).
+
+**Reviewer:** Maya Chen (documentation owner)
+
+**Process:** Doc updates require a **separate PR** (or clearly separated commits) reviewed by Maya before merge. Use `/update-docs` to generate proposals.
+
+---
+
+## Format
+
+Each entry:
+
+```markdown
+### YYYY-MM-DD — <short title>
+- **Trigger PR:** #<code-pr-number> or branch `<name>`
+- **Doc PR:** #<doc-pr-number>
+- **Changed files:** `docs/...`
+- **Code paths affected:** `src/robot/...`
+- **Reviewer:** Maya Chen
+- **Summary:** One sentence in plain language.
+```
+
+---
+
+## Entries
+
+### 2026-07-09 — Initial living docs system (proposed)
+- **Trigger PR:** N/A (bootstrap)
+- **Doc PR:** (pending)
+- **Changed files:** `docs/onboarding.md`, `docs/architecture.md`, `docs/module-guide.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`, `.cursor/rules/living-docs.mdc`, `.cursor/commands/update-docs.md`
+- **Code paths affected:** N/A — consolidates existing `challenge-assets/` onboarding artifacts
+- **Reviewer:** Maya Chen
+- **Summary:** Introduced living documentation layer extending Cursor onboarding rules and demo-artifacts; codified keyword-not-found worked example from `namespace.py` demo.
+
+---
+
+## Rules
+
+1. **No silent doc edits** in code-only PRs when behavior or conventions change.
+2. **Plain language** summaries — readable by PM/QA, not just engineers.
+3. **Link both PRs** — code change and doc change.
+4. If doc update is **not needed**, note why in the code PR (e.g. "internal refactor, no convention change").

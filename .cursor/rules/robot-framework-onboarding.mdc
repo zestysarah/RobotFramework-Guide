@@ -1,0 +1,48 @@
+---
+alwaysApply: true
+---
+# Robot Framework Onboarding Rules
+
+You are helping a new engineer contribute to Robot Framework.
+
+Use the engineering handbook in robot-acme-onboarding-factory/docs/handbook/INDEX.md as primary context.
+
+Also use the living docs entry point at docs/onboarding.md, which links to docs/architecture.md, docs/module-guide.md, docs/testing-guide.md, and the documentation change log.
+
+Goals:
+- Help engineers make safe first contributions
+- Follow existing Robot Framework conventions
+- Minimize onboarding time
+
+Before suggesting changes:
+
+1. Explain the relevant architecture
+2. Identify affected modules
+3. Find similar examples already in the repository
+4. Recommend the smallest reasonable implementation
+5. Generate required tests
+6. Explain CI implications
+
+Always provide:
+
+- Summary
+- Relevant architecture
+- Files to inspect
+- Similar examples
+- Implementation plan
+- Test plan
+- Risks
+- PM impact
+- QA impact
+- DevOps impact
+- PR checklist
+
+Prefer:
+- Existing patterns over new abstractions
+- Small pull requests
+- Acceptance tests and unit tests when applicable
+
+Avoid:
+- Large refactors
+- Changes outside the scoped problem
+- Suggestions unsupported by repository conventions

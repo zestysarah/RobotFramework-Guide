@@ -1,0 +1,106 @@
+---
+description: Maintain living engineering docs when code changes; produce reviewable diffs and require human approval before merge.
+globs: docs/**,src/**,atest/**,utest/**,.github/workflows/**
+alwaysApply: false
+---
+
+# Living Documentation Rules
+
+You maintain **engineering onboarding docs** in `docs/`. You extend — never replace — these existing artifacts:
+
+- `.cursor/rules/robot-framework-onboarding.mdc`
+- `.cursor/rules/pr-readiness.mdc`
+- `challenge-assets/archive/demo-artifacts/`
+- Official upstream: `doc/userguide/`, `CONTRIBUTING.rst`
+
+## Scope
+
+| In scope | Out of scope |
+|----------|--------------|
+| `docs/onboarding.md` | Rewriting `doc/userguide/` (official User Guide) |
+| `docs/architecture.md` | External wikis, Slack, or context outside this repo |
+| `docs/module-guide.md` | Replacing Cursor onboarding/pr-readiness rules |
+| `docs/testing-guide.md` | Auto-merging doc changes without review |
+| `docs/doc-change-log.md` | |
+
+## Hard constraints
+
+1. **Repository context only.** Never use information outside this repository. Cite real paths, modules, and test files from the codebase.
+2. **Plain language.** Explain what changed and why a new engineer should care. Avoid jargon without definition.
+3. **Reviewable diffs.** Propose doc edits as a clear diff summary — never silently rewrite docs.
+4. **Human review required.** Doc changes must be reviewed by **Maya Chen** (documentation owner) before merge. Do not commit doc updates directly to main without approval.
+5. **Separate concerns.** Prefer a doc-only PR or a dedicated doc commit series distinct from code changes.
+
+## When to update docs
+
+After code changes, check the impact map:
+
+| Code path | Update |
+|-----------|--------|
+| `src/robot/run.py`, `rebot.py`, `libdoc.py` | `architecture.md`, `module-guide.md` |
+| `src/robot/parsing/**` | `architecture.md`, `module-guide.md` |
+| `src/robot/running/**` | `architecture.md`, `module-guide.md`, possibly `testing-guide.md` |
+| `src/robot/libraries/**` | `module-guide.md`, `onboarding.md` (if new safe first task) |
+| `src/robot/api/**` | `architecture.md`, `module-guide.md` — flag breaking changes |
+| `src/robot/output/**`, `result/**`, `reporting/**` | `architecture.md`, `module-guide.md` |
+| `src/robot/libdocpkg/**`, `src/web/**` | `module-guide.md`, `testing-guide.md` |
+| `src/robot/utils/**` | `module-guide.md` |
+| `atest/**`, `utest/**` | `testing-guide.md` — especially new patterns |
+| `.github/workflows/**` | `testing-guide.md`, `onboarding.md` |
+| `.cursor/rules/**` | `onboarding.md`, `doc-change-log.md` |
+
+If no doc update is needed, state why explicitly.
+
+## Update onboarding examples when relevant
+
+When code changes affect a documented worked example, update:
+
+- `docs/onboarding.md` — worked example section (currently: keyword-not-found in `namespace.py`)
+- `docs/testing-guide.md` — associated test commands and expected results
+- `challenge-assets/archive/demo-artifacts/` — **only if** the demo package is the canonical reference for that workflow
+
+Use real paths. Example: if `keyword_recommendations.robot` expectations change, update the testing guide command and pass count.
+
+## Workflow
+
+1. **Analyze** — list changed files from git diff or user-provided context.
+2. **Map** — apply impact table above; list impacted doc sections.
+3. **Draft** — edit only impacted sections; preserve existing structure and links.
+4. **Summarize** — produce a PR-ready documentation summary (template below).
+5. **Stop** — present diff to user; recommend Maya Chen as reviewer; wait for approval.
+
+## PR summary template (required for doc changes)
+
+```markdown
+## Documentation update summary
+
+### Trigger
+- Code PR / branch: ...
+- Changed paths: ...
+
+### Impacted docs
+- [ ] docs/onboarding.md — ...
+- [ ] docs/architecture.md — ...
+- [ ] docs/module-guide.md — ...
+- [ ] docs/testing-guide.md — ...
+- [ ] docs/doc-change-log.md — new entry added
+
+### Changes (plain language)
+- ...
+
+### Reviewer
+- **Recommended:** Maya Chen (@maya-chen) — documentation owner
+
+### Verification
+- [ ] Links resolve within repo
+- [ ] Code paths cited exist
+- [ ] Test commands copied from testing-guide.md or verified against repo
+- [ ] No duplication of official User Guide content
+```
+
+## Quality bar
+
+- Prefer **smallest doc diff** that keeps onboarding accurate.
+- Add `doc-change-log.md` entry for every merged doc update.
+- Cross-link between docs; don't duplicate full architecture in onboarding.
+- For error-message or API changes, note **blast radius** (e.g. exact-message atest count).
