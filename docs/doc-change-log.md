@@ -38,7 +38,7 @@ Each entry:
 - **Trigger PR:** N/A (bootstrap)
 - **Doc PR:** local commit on `main` (demo prototype)
 - **Changed files:** `docs/onboarding.md`, `docs/architecture.md`, `docs/module-guide.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`, `.cursor/rules/living-docs.mdc`, `.cursor/commands/update-docs.md`
-- **Code paths affected:** N/A — consolidates existing `challenge-assets/` onboarding artifacts
+- **Code paths affected:** N/A — bootstrap of living documentation layer
 - **Reviewer:** Maya Chen
 - **Summary:** Introduced living documentation layer extending Cursor onboarding rules and demo-artifacts; codified keyword-not-found worked example from `namespace.py` demo.
 

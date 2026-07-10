@@ -142,4 +142,4 @@ Always run `invoke format` on touched Python before push.
 
 - [Onboarding](onboarding.md)
 - [Module guide](module-guide.md)
-- [Platform workflow demo](../challenge-assets/archive/demo-artifacts/platform-workflow.md)
+- [Documentation change log](doc-change-log.md)

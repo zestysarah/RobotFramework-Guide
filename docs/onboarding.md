@@ -5,7 +5,6 @@
 **This doc extends (does not replace):**
 - [`.cursor/rules/robot-framework-onboarding.mdc`](../.cursor/rules/robot-framework-onboarding.mdc) — agent behavior during coding
 - [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) — pre-submit review gate
-- [`challenge-assets/archive/demo-artifacts/`](../challenge-assets/archive/demo-artifacts/) — worked contribution package
 - Official upstream docs: [`CONTRIBUTING.rst`](../CONTRIBUTING.rst), [`doc/userguide/`](../doc/userguide/)
 
 **Documentation owner / reviewer:** Maya Chen (demo role — fictional staff engineer in the Acme scenario)
@@ -66,11 +65,11 @@ This repo includes a **completed demo first PR** you can study (not re-do):
 
 | Artifact | Path |
 |----------|------|
-| Implementation plan | [`challenge-assets/archive/demo-artifacts/first-pr-plan.md`](../challenge-assets/archive/demo-artifacts/first-pr-plan.md) |
+| Architecture | [`docs/architecture.md`](architecture.md) — keyword resolution flow |
 | Code | `src/robot/running/namespace.py` → `_raise_no_keyword_found()` |
 | Testdata | `atest/testdata/keywords/keyword_recommendations.robot` |
 | Meta-test runner | `atest/robot/keywords/keyword_recommendations.robot` |
-| Readiness review | [`challenge-assets/archive/demo-artifacts/pr-readiness-review.md`](../challenge-assets/archive/demo-artifacts/pr-readiness-review.md) |
+| Readiness review | [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) |
 
 **What it demonstrates:** When Robot cannot find a keyword and has no "Did you mean" suggestions, the error message appends guidance to verify the keyword name and that required libraries or resource files are imported. Cases that already receive recommendations are unchanged.
 
@@ -84,12 +83,12 @@ python atest/run.py atest/robot/keywords/keyword_recommendations.robot
 
 ## Contribution workflow (four roles)
 
-Use the [Platform Contribution Workflow](../challenge-assets/archive/demo-artifacts/platform-workflow.md):
+Use the living docs and Cursor rules together:
 
-1. **Engineer** — implementation plan (`first-pr-plan.md` template)
-2. **PM** — acceptance criteria (`release-impact.md`)
-3. **QA** — regression scenarios
-4. **DevOps** — CI impact and pre-PR commands
+1. **Engineer** — [`docs/module-guide.md`](module-guide.md) + `robot-framework-onboarding.mdc`
+2. **PM** — scoped outcome in PR summary; user-visible change in worked example above
+3. **QA** — [`docs/testing-guide.md`](testing-guide.md) regression commands
+4. **DevOps** — CI section in testing guide + `.github/workflows/*_pr.yml`
 
 Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-readiness.mdc`).
 

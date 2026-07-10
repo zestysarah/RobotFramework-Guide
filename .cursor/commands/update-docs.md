@@ -4,7 +4,7 @@ Analyze code changes, determine impacted living documentation, draft updates, an
 
 **Documentation owner:** Maya Chen — all doc PRs require her approval before merge.
 
-**Extends (does not replace):** `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, `challenge-assets/archive/demo-artifacts/`.
+**Extends (does not replace):** `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, and `docs/`.
 
 ---
 
@@ -60,7 +60,7 @@ Rules:
 - **Minimal diff** — edit only affected sections
 - Update **onboarding examples** when the worked example or test commands change
 - Add entry to `docs/doc-change-log.md`
-- Do **not** replace Cursor rules or challenge-assets; cross-link them
+- Do **not** replace Cursor rules; cross-link `docs/` instead
 
 ### Step 5 — Present reviewable output
 

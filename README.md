@@ -4,7 +4,7 @@ A **Cursor-native onboarding prototype** built on top of the real [Robot Framewo
 
 Robot Framework stands in for a fictional enterprise customer (**Acme**) and its internal SDK. The demo shows how rules, reusable workflows, Agent Mode, tests, CI, and living documentation help a new engineer make a safe first contribution without reading the entire codebase.
 
-> **Acme is a fictional mock account** created for a Solutions Architect demonstration. Names, metrics, and stakeholder roles in `challenge-assets/` are scenario artifacts, not real customers.
+> **Acme is a fictional mock account** used in this demonstration. Stakeholder names in the docs are scenario artifacts, not real customers.
 
 ---
 
@@ -14,22 +14,20 @@ Robot Framework stands in for a fictional enterprise customer (**Acme**) and its
 |-----------------|------|
 | Understand the demo | [`docs/onboarding.md`](docs/onboarding.md) |
 | See architecture for the worked example | [`docs/architecture.md`](docs/architecture.md) |
-| Follow the first-PR plan | [`challenge-assets/archive/demo-artifacts/first-pr-plan.md`](challenge-assets/archive/demo-artifacts/first-pr-plan.md) |
-| Review execution proof | [`challenge-assets/workflow-execution-proof.md`](challenge-assets/workflow-execution-proof.md) |
+| Review module and test guidance | [`docs/module-guide.md`](docs/module-guide.md), [`docs/testing-guide.md`](docs/testing-guide.md) |
 | Run documentation impact workflow | [`.cursor/commands/update-docs.md`](.cursor/commands/update-docs.md) (`/update-docs`) |
 
 **Cursor rules:** [`.cursor/rules/`](.cursor/rules/)
 
 ---
 
-## What Sarah added (demo layer)
+## Demo layer
 
 These paths contain the onboarding workflow artifact:
 
 - `docs/` — living engineering docs (architecture, module guide, testing guide)
 - `.cursor/rules/` — repository conventions, PR readiness, living-docs governance
 - `.cursor/commands/update-docs.md` — documentation impact command
-- `challenge-assets/` — ACME scenario narrative and contribution package
 - `src/robot/running/namespace.py` — worked example: keyword-not-found import-hint suffix
 - `atest/testdata/keywords/keyword_recommendations.robot` — acceptance expectations for the example
 
@@ -42,7 +40,7 @@ This repository is **not a GitHub fork**. It is a standalone repo that includes 
 **What this means on GitHub:**
 
 - The **Contributors** tab and old commits show Robot Framework maintainers — that is expected upstream history.
-- **Sarah Bailey's demo work** appears in recent commits and in the paths listed above.
+- **Demo work** appears in recent commits and in the paths listed above.
 - Browsing `src/robot/` at random shows the upstream framework, not custom demo code.
 
 For reviewers: judge the prototype by the **demo layer** and **recent commits**, not the entire framework tree.
