@@ -161,7 +161,7 @@ flowchart TD
 
 | File | Role |
 |------|------|
-| `robot-framework-onboarding-guide.md` | Context for architecture and conventions |
+| `robot-framework-onboarding-guide.md` | Context for architecture and conventions — see `docs/onboarding.md` |
 | `first-pr-plan.md` | Example engineer implementation plan |
 | `release-impact.md` | Example combined PM / QA / DevOps output |
 | `pr-readiness-review.md` | Example pre-submit readiness check |
