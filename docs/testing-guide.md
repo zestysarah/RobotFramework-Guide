@@ -122,7 +122,7 @@ Acceptance CI uses `--exclude no-ci` (skips manual/telnet tests).
 | `src/robot/parsing/` | `python utest/run.py -v parsing` + `atest/robot/parsing/...` |
 | `src/robot/libraries/BuiltIn.py` | `utest/` + `atest/robot/standard_libraries/builtin/...` |
 | `src/web/` | `npm test` |
-| Docs only (`docs/`) | No code tests; Maya reviews accuracy |
+| Docs only (`docs/`) | No code tests; documentation owner (demo role) reviews accuracy |
 
 Always run `invoke format` on touched Python before push.
 
