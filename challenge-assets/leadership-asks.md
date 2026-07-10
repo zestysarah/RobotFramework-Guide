@@ -1,5 +1,7 @@
 # Leadership Asks - Acme Strategic Renewal
 
+> **Internal SA exercise artifact — fictional scenario.** Illustrates how a Solutions Architect would escalate customer outcomes internally. Not a live customer request.
+
 **Sarah Bailey · Solutions Architect**
 
 These are the three internal escalations I need wired to Acme's **3 Goals in 30 Days (#3in30)** delivery. Each ask is **triggered by a milestone** - not "when things feel hard."

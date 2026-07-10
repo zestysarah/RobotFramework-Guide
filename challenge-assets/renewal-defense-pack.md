@@ -1,8 +1,9 @@
 # Acme - Renewal Defense Pack (Commercial Appendix)
 
-**Prepared by:** Sarah Bailey, Solutions Architect | **Account:** Acme | **Renewal:** ~90 days  
-**Operational plan:** [`acme-engagement-plan.md`](acme-engagement-plan.md) (canonical)  
-**Use in interview:** the renewal-defense summary for ADM, AE, and RD.
+> **Fictional scenario artifact.** Acme, stakeholder names, seat counts, and dollar figures are mock data for a Solutions Architect demonstration — not a real customer account.
+
+**Prepared by:** Sarah Bailey, Solutions Architect | **Account:** Acme (fictional) | **Renewal:** ~90 days (scenario)  
+**Operational plan:** [`acme-engagement-plan.md`](acme-engagement-plan.md) (canonical)
 
 ---
 

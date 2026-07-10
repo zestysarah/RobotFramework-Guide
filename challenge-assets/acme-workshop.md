@@ -1,5 +1,7 @@
 # Acme Platform Contribution Accelerator
 
+> **Fictional scenario artifact.** Acme and all metrics in this document are mock data for a Solutions Architect demonstration.
+
 ## 3 Goals in 30 Days (#3in30)
 
 When I reviewed the scenario, I immediately saw a pattern I've encountered before.

@@ -2,7 +2,7 @@
 
 **Purpose:** Answer "where do I edit?" for common contribution types.
 
-**Owner:** Maya Chen
+**Owner:** Maya Chen (demo role)
 
 ---
 
