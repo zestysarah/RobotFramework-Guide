@@ -63,6 +63,7 @@ Test step → Namespace.get_runner(name)
          → KeywordStore._get_runner(name)
          → no match → _raise_no_keyword_found()
          → KeywordRecommendationFinder (optional "Did you mean:")
+         → if no similar keywords: append import-hint suffix to base message
          → KeywordError → test FAIL
 ```
 

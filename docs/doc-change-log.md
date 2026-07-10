@@ -26,6 +26,14 @@ Each entry:
 
 ## Entries
 
+### 2026-07-09 — Keyword-not-found import-hint suffix (proposed)
+- **Trigger PR:** (pending — unstaged changes on `master`)
+- **Doc PR:** (pending)
+- **Changed files:** `docs/architecture.md`, `docs/module-guide.md`, `docs/onboarding.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`
+- **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
+- **Reviewer:** Maya Chen
+- **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated in 23 testdata cases.
+
 ### 2026-07-09 — Initial living docs system (proposed)
 - **Trigger PR:** N/A (bootstrap)
 - **Doc PR:** (pending)
