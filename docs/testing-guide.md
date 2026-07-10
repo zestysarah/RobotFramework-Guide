@@ -2,7 +2,7 @@
 
 **Purpose:** How this repo verifies changes. Required reading before any behavior change.
 
-**Owner:** Maya Chen (demo role)
+**Owner:** documentation owner (demo role)
 
 **Extends:** [`CONTRIBUTING.rst`](../CONTRIBUTING.rst) testing sections.
 

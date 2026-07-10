@@ -2,7 +2,7 @@
 
 A **Cursor-native onboarding prototype** built on top of the real [Robot Framework](https://github.com/robotframework/robotframework) codebase.
 
-Robot Framework stands in for a fictional enterprise customer (**Acme**) and its internal SDK. The demo shows how rules, reusable workflows, Agent Mode, tests, CI, and living documentation help a new engineer make a safe first contribution without reading the entire codebase.
+Robot Framework stands in for a fictional enterprise customer (**Acme**) and its internal SDK. The demo shows how rules, slash commands, Agent Mode, tests, CI, and living documentation help a new engineer make a safe first contribution without reading the entire codebase.
 
 > **Acme is a fictional mock account** used in this demonstration. Stakeholder names in the docs are scenario artifacts, not real customers.
 
@@ -12,6 +12,7 @@ Robot Framework stands in for a fictional enterprise customer (**Acme**) and its
 
 | If you want to… | Open |
 |-----------------|------|
+| Run onboarding workflow | [`.cursor/commands/onboarding.md`](.cursor/commands/onboarding.md) (`/onboarding`) |
 | Understand the demo | [`docs/onboarding.md`](docs/onboarding.md) |
 | See architecture for the worked example | [`docs/architecture.md`](docs/architecture.md) |
 | Review module and test guidance | [`docs/module-guide.md`](docs/module-guide.md), [`docs/testing-guide.md`](docs/testing-guide.md) |
@@ -27,7 +28,7 @@ These paths contain the onboarding workflow artifact:
 
 - `docs/` — living engineering docs (architecture, module guide, testing guide)
 - `.cursor/rules/` — repository conventions, PR readiness, living-docs governance
-- `.cursor/commands/update-docs.md` — documentation impact command
+- `.cursor/commands/` — `/onboarding` and `/update-docs` slash commands
 - `src/robot/running/namespace.py` — worked example: keyword-not-found import-hint suffix
 - `atest/testdata/keywords/keyword_recommendations.robot` — acceptance expectations for the example
 
@@ -50,7 +51,7 @@ For reviewers: judge the prototype by the **demo layer** and **recent commits**,
 ## Clone and verify
 
 ```bash
-git clone https://github.com/zestysarah/RobotFramework-Guide.git
+git clone https://github.com/<org>/RobotFramework-Guide.git
 cd RobotFramework-Guide
 
 python3 -m pip install -r requirements-dev.txt
