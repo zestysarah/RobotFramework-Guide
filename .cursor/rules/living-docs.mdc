@@ -10,7 +10,7 @@ You maintain **engineering onboarding docs** in `docs/`. You extend — never re
 
 - `.cursor/rules/robot-framework-onboarding.mdc`
 - `.cursor/rules/pr-readiness.mdc`
-- `challenge-assets/archive/demo-artifacts/`
+- `docs/`
 - Official upstream: `doc/userguide/`, `CONTRIBUTING.rst`
 
 ## Scope
@@ -57,7 +57,6 @@ When code changes affect a documented worked example, update:
 
 - `docs/onboarding.md` — worked example section (currently: keyword-not-found in `namespace.py`)
 - `docs/testing-guide.md` — associated test commands and expected results
-- `challenge-assets/archive/demo-artifacts/` — **only if** the demo package is the canonical reference for that workflow
 
 Use real paths. Example: if `keyword_recommendations.robot` expectations change, update the testing guide command and pass count.
 

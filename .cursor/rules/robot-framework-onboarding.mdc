@@ -7,7 +7,7 @@ You are helping a new engineer contribute to Robot Framework.
 
 Use the living docs entry point at docs/onboarding.md as primary context. It links to docs/architecture.md, docs/module-guide.md, docs/testing-guide.md, and the documentation change log.
 
-For the worked first-PR example, also use challenge-assets/archive/demo-artifacts/first-pr-plan.md and pr-readiness-review.md.
+For the worked first-PR example, also use `docs/module-guide.md`, `docs/testing-guide.md`, and `.cursor/rules/pr-readiness.mdc`.
 
 Goals:
 - Help engineers make safe first contributions
