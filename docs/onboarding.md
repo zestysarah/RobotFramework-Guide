@@ -7,14 +7,14 @@
 - [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) — pre-submit review gate
 - Official upstream docs: [`CONTRIBUTING.rst`](../CONTRIBUTING.rst), [`doc/userguide/`](../doc/userguide/)
 
-**Documentation owner / reviewer:** Maya Chen (demo role — fictional staff engineer in the Acme scenario)
+**Documentation owner / reviewer:** documentation owner (demo role — fictional staff engineer in the Acme scenario)
 
 ---
 
 ## Day 0: Environment (30 minutes)
 
 ```bash
-git clone https://github.com/zestysarah/RobotFramework-Guide.git
+git clone https://github.com/<org>/RobotFramework-Guide.git
 cd RobotFramework-Guide
 python3 -m pip install -r requirements-dev.txt
 python3 -m pip install -r utest/requirements.txt
@@ -28,7 +28,7 @@ python3 utest/run.py -v utils          # quick smoke
 
 | Goal | Command |
 |------|---------|
-| Run from source | `python src/robot/run.py [options] tests.robot` |
+| Run from source | `python3 src/robot/run.py [options] tests.robot` |
 | Fast manual check | `./rundevel.py atest/testdata/...` |
 | Format before PR | `invoke format` |
 
@@ -76,7 +76,7 @@ This repo includes a **completed demo first PR** you can study (not re-do):
 **Verify the example still passes:**
 
 ```bash
-python atest/run.py atest/robot/keywords/keyword_recommendations.robot
+python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 ```
 
 ---
@@ -101,7 +101,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 - [ ] Unit tests pass: `python utest/run.py -v <area>`
 - [ ] Acceptance tests pass for affected area
 - [ ] PR links issue; includes before/after for user-visible changes
-- [ ] If code changed public behavior → run `/update-docs` and open doc PR for Maya review
+- [ ] If code changed public behavior → run `/update-docs` and open doc PR for documentation owner review
 
 ---
 
@@ -109,6 +109,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 
 | Resource | When to use |
 |----------|-------------|
+| `/onboarding` command | Day 0–3 — guided path from clone to first PR |
 | `robot-framework-onboarding.mdc` | Always — guides safe contributions |
 | `pr-readiness.mdc` | Before opening PR |
 | `living-docs.mdc` | When updating engineering docs |
@@ -119,7 +120,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 ## Escalation
 
 - **Architecture / scope questions:** `#devel` on [Robot Framework Slack](https://slack.robotframework.org)
-- **Internal onboarding docs:** Maya Chen
+- **Internal onboarding docs:** documentation owner (demo role)
 - **Living doc updates:** Open doc PR; do not edit docs silently in code PRs without review
 
 ---

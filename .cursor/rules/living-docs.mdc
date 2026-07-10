@@ -28,7 +28,7 @@ You maintain **engineering onboarding docs** in `docs/`. You extend — never re
 1. **Repository context only.** Never use information outside this repository. Cite real paths, modules, and test files from the codebase.
 2. **Plain language.** Explain what changed and why a new engineer should care. Avoid jargon without definition.
 3. **Reviewable diffs.** Propose doc edits as a clear diff summary — never silently rewrite docs.
-4. **Human review required.** Doc changes must be reviewed by **Maya Chen** (documentation owner) before merge. Do not commit doc updates directly to main without approval.
+4. **Human review required.** Doc changes must be reviewed by the **documentation owner (demo role)** before merge. Do not commit doc updates directly to main without approval.
 5. **Separate concerns.** Prefer a doc-only PR or a dedicated doc commit series distinct from code changes.
 
 ## When to update docs
@@ -66,7 +66,7 @@ Use real paths. Example: if `keyword_recommendations.robot` expectations change,
 2. **Map** — apply impact table above; list impacted doc sections.
 3. **Draft** — edit only impacted sections; preserve existing structure and links.
 4. **Summarize** — produce a PR-ready documentation summary (template below).
-5. **Stop** — present diff to user; recommend Maya Chen as reviewer; wait for approval.
+5. **Stop** — present diff to user; recommend documentation owner (demo role) as reviewer; wait for approval.
 
 ## PR summary template (required for doc changes)
 
@@ -88,7 +88,7 @@ Use real paths. Example: if `keyword_recommendations.robot` expectations change,
 - ...
 
 ### Reviewer
-- **Recommended:** Maya Chen (@maya-chen) — documentation owner
+- **Recommended:** documentation owner (demo role)
 
 ### Verification
 - [ ] Links resolve within repo

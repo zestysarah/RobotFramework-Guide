@@ -2,7 +2,7 @@
 
 Analyze code changes, determine impacted living documentation, draft updates, and produce a PR-ready summary for human review.
 
-**Documentation owner:** Maya Chen — all doc PRs require her approval before merge.
+**Documentation owner:** documentation owner (demo role) — all doc PRs require human review before merge.
 
 **Extends (does not replace):** `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, and `docs/`.
 
@@ -69,7 +69,7 @@ Return to the user:
 1. **Impact analysis table** (changed files → doc sections)
 2. **Proposed diffs** (or full updated sections) for each doc
 3. **PR-ready documentation summary** (use template from `living-docs.mdc`)
-4. **Recommended reviewer:** Maya Chen
+4. **Recommended reviewer:** documentation owner (demo role)
 5. **Explicit ask:** "Approve these doc changes to commit/open doc PR?"
 
 **Do not commit or merge without human approval.**
@@ -99,7 +99,7 @@ Return to the user:
 - docs/doc-change-log.md (new entry)
 
 ### Reviewer
-**Maya Chen** — documentation owner
+**documentation owner (demo role)**
 
 ### Checklist
 - [ ] Onboarding examples updated (if applicable)
@@ -130,6 +130,7 @@ Return to the user:
 
 ## Related commands and rules
 
+- `/onboarding` — guided path from clone to first PR
 - `@living-docs` rule — agent behavior for doc maintenance
 - `@robot-framework-onboarding` — contribution guidance during coding
 - `@pr-readiness` — before code PR submission
