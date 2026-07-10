@@ -73,9 +73,6 @@ Expected result: **53 tests, 53 passed**.
 |------|-----|
 | Most of `src/robot/`, `atest/`, `utest/` | Upstream Robot Framework — realistic stand-in, not demo authorship |
 | `README.rst` | Upstream project README |
-| `challenge-assets/archive/mock-assessment.md` | Internal self-review (keep local only) |
-| `challenge-assets/archive/interview-day-wow-guide.md` | Interview rehearsal notes (keep local only) |
-| `robot-acme-onboarding-factory/` | Separate post-sales prototype (local only) |
 
 ---
 
