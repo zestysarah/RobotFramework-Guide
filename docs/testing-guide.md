@@ -87,7 +87,7 @@ python atest/run.py atest/robot/keywords/keyword_recommendations.robot
 # Demo result: 53 tests, 53 passed
 ```
 
-**Warning:** 100+ tests assert exact `"No keyword with name '…' found."` substrings. Message changes have large blast radius — prefer additive suffixes.
+**Warning:** 100+ tests assert exact `"No keyword with name '…' found."` substrings. Message changes have large blast radius — prefer additive suffixes. In `keyword_recommendations.robot`, only no-recommendation cases (23 tests) include the import-hint suffix; "Did you mean" cases keep their existing expected text.
 
 ---
 

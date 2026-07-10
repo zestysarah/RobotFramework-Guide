@@ -317,8 +317,13 @@ class KeywordStore:
                 *self.libraries.values(),
                 *self.resources.values(),
             )
-            raise KeywordError(finder.recommend_similar_keywords(name, message))
-        raise KeywordError(message)
+            recommended = finder.recommend_similar_keywords(name, message)
+            if recommended != message:
+                raise KeywordError(recommended)
+        raise KeywordError(
+            f"{message} Verify the keyword name and that required libraries or "
+            f"resource files are imported."
+        )
 
     def _get_runner(self, name, strip_bdd_prefix=True):
         if not name:

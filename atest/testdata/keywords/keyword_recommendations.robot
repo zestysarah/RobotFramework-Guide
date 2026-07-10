@@ -56,19 +56,19 @@ Implicit Keyword Similar To Keyword In Imported Resource
     Keywword Only In Resource 1
 
 Implicit Long Alphanumeric Garbage Keyword
-    [Documentation]    FAIL    No keyword with name 'fhj329gh9ufhds98f3972hufd9fh839832fh9ud8h8' found.
+    [Documentation]    FAIL    No keyword with name 'fhj329gh9ufhds98f3972hufd9fh839832fh9ud8h8' found. Verify the keyword name and that required libraries or resource files are imported.
     fhj329gh9ufhds98f3972hufd9fh839832fh9ud8h8
 
 Explicit Long Alphanumeric Garbage Keyword
-    [Documentation]    FAIL    No keyword with name 'fhj329gh9ufhds98.f3972hufd9fh839832fh9ud8h8' found.
+    [Documentation]    FAIL    No keyword with name 'fhj329gh9ufhds98.f3972hufd9fh839832fh9ud8h8' found. Verify the keyword name and that required libraries or resource files are imported.
     fhj329gh9ufhds98.f3972hufd9fh839832fh9ud8h8
 
 Implicit Special Character Garbage Keyword
-    [Documentation]    FAIL    No keyword with name '*&(&^%&%$#%#@###!@!#@$$%#%&^<">:>?:""{+' found.
+    [Documentation]    FAIL    No keyword with name '*&(&^%&%$#%#@###!@!#@$$%#%&^<">:>?:""{+' found. Verify the keyword name and that required libraries or resource files are imported.
     *&(&^%&%$#%#@###!@!#@$$%#%&^<">:>?:""{+
 
 Explicit Special Character Garbage Keyword
-    [Documentation]    FAIL    No keyword with name '*&(&^%&%$#.%#@###!@!#@$$%#%&^<">:>?:""{+' found.
+    [Documentation]    FAIL    No keyword with name '*&(&^%&%$#.%#@###!@!#@$$%#%&^<">:>?:""{+' found. Verify the keyword name and that required libraries or resource files are imported.
     *&(&^%&%$#.%#@###!@!#@$$%#%&^<">:>?:""{+
 
 Implicit Keyword Similar To User Keyword
@@ -77,7 +77,7 @@ Implicit Keyword Similar To User Keyword
     A Uuser Keyword
 
 Wrapped By Run Keyword Implicit Missing
-    [Documentation]    FAIL    No keyword with name 'missing keyword' found.
+    [Documentation]    FAIL    No keyword with name 'missing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword    missing keyword
 
 Wrapped By Run Keyword Implicit Missing Similar To Both Libraries
@@ -94,16 +94,16 @@ Wrapped By Run Keyword Explicit Missing Similar To Both Libraries
     Run Keyword    RecLibrary1.kkeyword in both libraries
 
 Wrapped By Run Keyword Explicit Missing
-    [Documentation]    FAIL    No keyword with name 'RecLibrary1.missing keyword' found.
+    [Documentation]    FAIL    No keyword with name 'RecLibrary1.missing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword    RecLibrary1.missing keyword
 
 Wrapped By Run Keyword And Ignore Error
     ${status}    ${error} =    Run Keyword And Ignore Error    missing keyword
     Should Be Equal    ${status}    FAIL
-    Should Be Equal    ${error}    No keyword with name 'missing keyword' found.
+    Should Be Equal    ${error}    No keyword with name 'missing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
 
 Wrapped By Run Keyword Whitespace
-    [Documentation]    FAIL    No keyword with name ' ' found.
+    [Documentation]    FAIL    No keyword with name ' ' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword    ${SPACE}
 
 Misspelled Keyword Capitalized
@@ -174,11 +174,11 @@ Similar Keywords In Resources And Libraries
     Similar Kw
 
 Non-similar Embedded User Keyword
-    [Documentation]    FAIL    No keyword with name 'Unique misspelled kkw blah' found.
+    [Documentation]    FAIL    No keyword with name 'Unique misspelled kkw blah' found. Verify the keyword name and that required libraries or resource files are imported.
     Unique misspelled kkw blah
 
 Embedded Similar User Keywords
-    [Documentation]    FAIL    No keyword with name 'Embbedded User joe Argument password Keyword 3' found.
+    [Documentation]    FAIL    No keyword with name 'Embbedded User joe Argument password Keyword 3' found. Verify the keyword name and that required libraries or resource files are imported.
     Embbedded User joe Argument password Keyword 3
 
 Existing Non-ASCII Keyword
@@ -188,11 +188,11 @@ Existing Non-ASCII Keyword
     hyvää öytä
 
 Wrong Library Name
-    [Documentation]    FAIL    No keyword with name 'NoSuchLib.Nothing' found.
+    [Documentation]    FAIL    No keyword with name 'NoSuchLib.Nothing' found. Verify the keyword name and that required libraries or resource files are imported.
     NoSuchLib.Nothing
 
 Wrong Library Name 2
-    [Documentation]    FAIL    No keyword with name 'NoSuchLib.Action' found.
+    [Documentation]    FAIL    No keyword with name 'NoSuchLib.Action' found. Verify the keyword name and that required libraries or resource files are imported.
     NoSuchLib.Action
 
 BuiltIn Similar To Other BuiltIns
@@ -202,7 +202,7 @@ BuiltIn Similar To Other BuiltIns
     Atcion And Ignore Problems
 
 Substring of Long Keyword
-    [Documentation]    FAIL    No keyword with name 'Really Long Keyword' found.
+    [Documentation]    FAIL    No keyword with name 'Really Long Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Really Long Keyword
 
 Similar To Really Long Keyword
@@ -218,43 +218,43 @@ Misspelled Keyword With Arguments
     recoord    message=hello world    level=WARN
 
 Just Library Name
-    [Documentation]    FAIL    No keyword with name 'RecLibrary1' found.
+    [Documentation]    FAIL    No keyword with name 'RecLibrary1' found. Verify the keyword name and that required libraries or resource files are imported.
     RecLibrary1
 
 Leading Period Keyword
-    [Documentation]    FAIL    No keyword with name '.Nothing' found.
+    [Documentation]    FAIL    No keyword with name '.Nothing' found. Verify the keyword name and that required libraries or resource files are imported.
     .Nothing
 
 Leading Period Library Name
-    [Documentation]    FAIL    No keyword with name '.RecLibrary1' found.
+    [Documentation]    FAIL    No keyword with name '.RecLibrary1' found. Verify the keyword name and that required libraries or resource files are imported.
     .RecLibrary1
 
 Ending In Period Keyword
-    [Documentation]    FAIL    No keyword with name 'Nothing.' found.
+    [Documentation]    FAIL    No keyword with name 'Nothing.' found. Verify the keyword name and that required libraries or resource files are imported.
     Nothing.
 
 Ending In Period Library Name
-    [Documentation]    FAIL    No keyword with name 'RecLibrary1.' found.
+    [Documentation]    FAIL    No keyword with name 'RecLibrary1.' found. Verify the keyword name and that required libraries or resource files are imported.
     RecLibrary1.
 
 Period
-    [Documentation]    FAIL    No keyword with name '.' found.
+    [Documentation]    FAIL    No keyword with name '.' found. Verify the keyword name and that required libraries or resource files are imported.
     .
 
 Underscore
-    [Documentation]    FAIL    No keyword with name '_' found.
+    [Documentation]    FAIL    No keyword with name '_' found. Verify the keyword name and that required libraries or resource files are imported.
     _
 
 Dollar
-    [Documentation]    FAIL    No keyword with name '$' found.
+    [Documentation]    FAIL    No keyword with name '$' found. Verify the keyword name and that required libraries or resource files are imported.
     $
 
 Curly Brace
-    [Documentation]    FAIL    No keyword with name '{}' found.
+    [Documentation]    FAIL    No keyword with name '{}' found. Verify the keyword name and that required libraries or resource files are imported.
     {}
 
 More Non-ASCII
-    [Documentation]    FAIL    No keyword with name 'ლ(ಠ益ಠლ)' found.
+    [Documentation]    FAIL    No keyword with name 'ლ(ಠ益ಠლ)' found. Verify the keyword name and that required libraries or resource files are imported.
     ლ(ಠ益ಠლ)
 
 Non-ASCII But Similar

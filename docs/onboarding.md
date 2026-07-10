@@ -72,6 +72,8 @@ This repo includes a **completed demo first PR** you can study (not re-do):
 | Meta-test runner | `atest/robot/keywords/keyword_recommendations.robot` |
 | Readiness review | [`challenge-assets/archive/demo-artifacts/pr-readiness-review.md`](../challenge-assets/archive/demo-artifacts/pr-readiness-review.md) |
 
+**What it demonstrates:** When Robot cannot find a keyword and has no "Did you mean" suggestions, the error message appends guidance to verify the keyword name and that required libraries or resource files are imported. Cases that already receive recommendations are unchanged.
+
 **Verify the example still passes:**
 
 ```bash

@@ -32,11 +32,14 @@
 | `timeouts/` | Keyword/suite timeouts |
 | `importer.py` | Library/resource import |
 
-**Example change:** `_raise_no_keyword_found()` in `namespace.py` (lines ~301–326) — adds suffix when no fuzzy match:
+**Example change:** `_raise_no_keyword_found()` in `namespace.py` (lines ~301–326) — raises with "Did you mean" when fuzzy matches exist; otherwise appends an import-hint suffix:
 
 ```python
 message = f"No keyword with name '{name}' found."
-# ... recommendation logic ...
+# ... KeywordRecommendationFinder ...
+recommended = finder.recommend_similar_keywords(name, message)
+if recommended != message:
+    raise KeywordError(recommended)
 raise KeywordError(
     f"{message} Verify the keyword name and that required libraries or "
     f"resource files are imported."
