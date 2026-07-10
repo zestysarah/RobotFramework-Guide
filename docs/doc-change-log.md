@@ -2,7 +2,7 @@
 
 **Purpose:** Audit trail for living engineering docs (`docs/`, not `doc/userguide/`).
 
-**Reviewer:** Maya Chen (documentation owner)
+**Reviewer:** Maya Chen (demo role — documentation owner in the Acme scenario)
 
 **Process:** Doc updates require a **separate PR** (or clearly separated commits) reviewed by Maya before merge. Use `/update-docs` to generate proposals.
 
@@ -26,17 +26,17 @@ Each entry:
 
 ## Entries
 
-### 2026-07-09 — Keyword-not-found import-hint suffix (proposed)
-- **Trigger PR:** (pending — unstaged changes on `master`)
-- **Doc PR:** (pending)
+### 2026-07-09 — Keyword-not-found import-hint suffix
+- **Trigger PR:** local commit on `main` (demo prototype)
+- **Doc PR:** same branch (demo prototype — separate doc PR in production workflow)
 - **Changed files:** `docs/architecture.md`, `docs/module-guide.md`, `docs/onboarding.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`
 - **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
 - **Reviewer:** Maya Chen
 - **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated in 23 testdata cases.
 
-### 2026-07-09 — Initial living docs system (proposed)
+### 2026-07-09 — Initial living docs system
 - **Trigger PR:** N/A (bootstrap)
-- **Doc PR:** (pending)
+- **Doc PR:** local commit on `main` (demo prototype)
 - **Changed files:** `docs/onboarding.md`, `docs/architecture.md`, `docs/module-guide.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`, `.cursor/rules/living-docs.mdc`, `.cursor/commands/update-docs.md`
 - **Code paths affected:** N/A — consolidates existing `challenge-assets/` onboarding artifacts
 - **Reviewer:** Maya Chen

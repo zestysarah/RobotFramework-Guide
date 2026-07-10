@@ -4,7 +4,7 @@
 
 **Complements:** [`doc/userguide/`](../doc/userguide/) (user-facing) and [`doc/api/`](../doc/api/) (Sphinx API reference).
 
-**Owner:** Maya Chen · **Last reviewed:** (set on first doc PR)
+**Owner:** Maya Chen (demo role) · **Last reviewed:** 2026-07-10
 
 ---
 

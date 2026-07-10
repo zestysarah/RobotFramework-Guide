@@ -8,22 +8,22 @@
 - [`challenge-assets/archive/demo-artifacts/`](../challenge-assets/archive/demo-artifacts/) — worked contribution package
 - Official upstream docs: [`CONTRIBUTING.rst`](../CONTRIBUTING.rst), [`doc/userguide/`](../doc/userguide/)
 
-**Documentation owner / reviewer:** Maya Chen (Staff Engineer)
+**Documentation owner / reviewer:** Maya Chen (demo role — fictional staff engineer in the Acme scenario)
 
 ---
 
 ## Day 0: Environment (30 minutes)
 
 ```bash
-git clone https://github.com/robotframework/robotframework.git
-cd robotframework
-pip install -r requirements-dev.txt
-pip install -r utest/requirements.txt
-pip install -r atest/requirements-run.txt
+git clone https://github.com/zestysarah/RobotFramework-Guide.git
+cd RobotFramework-Guide
+python3 -m pip install -r requirements-dev.txt
+python3 -m pip install -r utest/requirements.txt
+python3 -m pip install -r atest/requirements-run.txt
 
 # Verify
-python src/robot/run.py --version
-python utest/run.py -v utils          # quick smoke
+python3 src/robot/run.py --version
+python3 utest/run.py -v utils          # quick smoke
 ./rundevel.py atest/testdata/keywords/keyword_recommendations.robot
 ```
 
