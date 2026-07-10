@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+# PR Readiness Review
+
+Review proposed changes as if they are a first PR from a new Robot Framework contributor.
+
+Goal:
+Catch issues before code review and help the engineer submit a small, safe, convention-following PR.
+
+Check for:
+
+- Scope creep
+- Convention mismatches
+- Missing or weak tests
+- Missing acceptance coverage
+- Error messages that are unclear or inconsistent
+- Documentation gaps
+- CI risk
+- Maintainability concerns
+- Changes that affect public APIs or backwards compatibility
+
+Always return:
+
+- Pass / Needs Work
+- Summary
+- Findings
+- Recommended fixes
+- Tests to run
+- QA risks
+- DevOps / CI risks
+- Final PR checklist
+
+Be strict but practical. Prefer small, reviewable changes over broad refactors.
