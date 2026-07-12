@@ -112,11 +112,14 @@ python3 rundevel.py run --test "Non Existing Implicit Keyword 1" atest/testdata/
 No keyword with name 'This Keyword Does Not Exist Anywhere' found.
 ```
 
-Show the code diff (instant, no agent required):
+Show the code diff (instant after history fetch):
 
 ```bash
-git diff 168dfc259..a774a9cf0 -- src/robot/running/namespace.py
+git fetch origin --depth=500 2>/dev/null || true
+git diff 99d5b8a41..a774a9cf0 -- src/robot/running/namespace.py
 ```
+
+**Commits:** `99d5b8a41` (before) → `a774a9cf0` (import-hint feature). If you see `bad revision`, deepen history with `git fetch origin --depth=500`.
 
 **Key lines in diff:** `raise KeywordError(message)` → suffix with `Verify the keyword name and that required libraries or resource files are imported.`
 
@@ -128,10 +131,11 @@ git diff 168dfc259..a774a9cf0 -- src/robot/running/namespace.py
 
 **Say:** "The agent maps changed paths to doc sections — same table seniors carry in their heads."
 
-If `main...HEAD` shows no `namespace.py` diff (change already on `main`), use the worked-example commit:
+If `main...HEAD` shows no `namespace.py` diff (change already on `main`), use the worked-example commits:
 
 ```bash
-git diff 168dfc259..a774a9cf0 -- src/robot/running/namespace.py
+git fetch origin --depth=500 2>/dev/null || true
+git diff 99d5b8a41..a774a9cf0 -- src/robot/running/namespace.py
 ```
 
 Or show branch diff for the demo layer:
@@ -165,7 +169,7 @@ suggestions. Smallest safe plan, impacted files, tests, CI, PR summary.
 
 ```
 Follow .cursor/commands/update-docs.md.
-Analyze git diff 168dfc259..a774a9cf0 for src/robot/running/namespace.py.
+Analyze git diff 99d5b8a41..a774a9cf0 for src/robot/running/namespace.py.
 Identify impacted docs, draft minimal updates, produce a review package for Maya Chen.
 Do not commit without approval.
 ```
@@ -180,7 +184,7 @@ Do not commit without approval.
 | Agent slow (>60 sec) | Skip to pre-opened files; read talk tracks from this doc |
 | Agent hallucinates paths | Point to `repository-conventions.mdc` **Approved context boundaries** |
 | Live test slow | Show last green Acme CI run; quote "53 passed" from this doc |
-| Before/after demo fails | Read static before message + show `git diff 168dfc259..a774a9cf0` |
+| Before/after demo fails | Read static before message + show `git diff 99d5b8a41..a774a9cf0` (run `git fetch origin --depth=500` first if shallow) |
 | Acme CI red | Explain "Update branch" regression; reference fix commit `0151c2a47` |
 | Asked about 15k commits | "Upstream history on purpose — judge the demo layer: `docs/`, `.cursor/`, one worked code change." |
 

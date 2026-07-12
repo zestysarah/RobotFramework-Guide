@@ -26,6 +26,14 @@ Each entry:
 
 ## Entries
 
+### 2026-07-12 — Pre-flight checklist command fixes
+- **Trigger PR:** `demo/acme-continuous-knowledge-factory`
+- **Doc PR:** (pending)
+- **Changed files:** `docs/acme-demo-prep-checklist.md`, `docs/acme-demo-10min-reel.md`
+- **Code paths affected:** (none)
+- **Reviewer:** Maya Chen (Phase 1 human reviewer)
+- **Summary:** Corrected pre-flight git diff to use feature-commit parent (`99d5b8a41..a774a9cf0`), added shallow-clone fetch step, explicit dependency install, smoke-test exit-code note, and troubleshooting table.
+
 ### 2026-07-12 — Acme continuous knowledge factory workflow
 - **Trigger PR:** `demo/acme-continuous-knowledge-factory`
 - **Doc PR:** same branch (demo)
