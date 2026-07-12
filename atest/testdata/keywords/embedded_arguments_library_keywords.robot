@@ -69,7 +69,7 @@ Non-Existing Variable in Embedded Arguments
     User ${non existing} Selects ${variables} From Webshop
 
 Custom Embedded Argument Regexp
-    [Documentation]    FAIL No keyword with name 'Result of a + b is fail' found.
+    [Documentation]    FAIL No keyword with name 'Result of a + b is fail' found. Verify the keyword name and that required libraries or resource files are imported.
     I execute "foo"
     I execute "bar" with "zap"
     Result of 1 + 1 is 2
@@ -133,12 +133,12 @@ Escaping Values Given As Embedded Arguments
     Should Be Equal    ${name}-${item}    ${EMPTY}-${SPACE}
 
 Embedded Arguments Syntax is Space Sensitive
-    [Documentation]    FAIL No keyword with name 'User Janne Selects x fromwebshop' found.
+    [Documentation]    FAIL No keyword with name 'User Janne Selects x fromwebshop' found. Verify the keyword name and that required libraries or resource files are imported.
     User Janne Selects x from webshop
     User Janne Selects x fromwebshop
 
 Embedded Arguments Syntax is Underscore Sensitive
-    [Documentation]    FAIL No keyword with name 'User Janne Selects x from_webshop' found.
+    [Documentation]    FAIL No keyword with name 'User Janne Selects x from_webshop' found. Verify the keyword name and that required libraries or resource files are imported.
     User Janne Selects x from webshop
     User Janne Selects x from_webshop
 
@@ -183,7 +183,7 @@ Keyword with both embedded and normal arguments with too few arguments
     Number of horses should be
 
 Must accept at least as many positional arguments as there are embedded arguments
-    [Documentation]    FAIL No keyword with name 'Wrong number of embedded args' found.
+    [Documentation]    FAIL No keyword with name 'Wrong number of embedded args' found. Verify the keyword name and that required libraries or resource files are imported.
     Wrong number of embedded args
 
 Optional Non-Embedded Args Are Okay
@@ -224,9 +224,9 @@ Same name with same regexp fails
     It is totally same
 
 Embedded arguments cannot have type information
-    [Documentation]    FAIL No keyword with name 'Embedded 123 with type is not supported' found.
+    [Documentation]    FAIL No keyword with name 'Embedded 123 with type is not supported' found. Verify the keyword name and that required libraries or resource files are imported.
     Embedded 123 with type is not supported
 
 Embedded type can nevertheless be invalid
-    [Documentation]    FAIL No keyword with name 'Embedded type can be invalid' found.
+    [Documentation]    FAIL No keyword with name 'Embedded type can be invalid' found. Verify the keyword name and that required libraries or resource files are imported.
     Embedded type can be invalid

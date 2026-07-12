@@ -4,7 +4,7 @@ Suite Teardown    Non-Existing Keyword
 Default Tags      tag1    tag2
 
 *** Variables ***
-${ERROR}    Parent suite teardown failed:\nNo keyword with name 'Non-Existing Keyword' found.
+${ERROR}    Parent suite teardown failed:\nNo keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
 
 *** Test Cases ***
 Test 1

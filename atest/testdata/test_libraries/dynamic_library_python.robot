@@ -36,7 +36,7 @@ Non-ASCII keyword name works when UTF-8 bytes
     Should Be Equal    ${name}    UTF-8 nön-äscïï
 
 Non-ASCII keyword name fails when other bytes
-    [Documentation]  FAIL No keyword with name 'Latin1 nön-äscïï' found.
+    [Documentation]  FAIL No keyword with name 'Latin1 nön-äscïï' found. Verify the keyword name and that required libraries or resource files are imported.
     Latin1 nön-äscïï
 
 Run Keyword in Static Library
@@ -49,7 +49,7 @@ Run Keyword in Static Library
     Should Be Equal  ${ret}  this is returned
 
 Not Found Keyword
-    [Documentation]  FAIL No keyword with name 'Get Keyword That Does Not Exist' found.
+    [Documentation]  FAIL No keyword with name 'Get Keyword That Does Not Exist' found. Verify the keyword name and that required libraries or resource files are imported.
     Get Keyword That Does Not Exist
 
 Dynamic libraries should work without argument specification

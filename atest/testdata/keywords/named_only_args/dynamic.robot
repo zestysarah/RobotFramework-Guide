@@ -68,5 +68,5 @@ With other arguments
     Args Should Have Been    k4=!!!    kwo_def=k2     k3=!          pos_req=p1    pos_def=p2    kwo_req=k1
 
 Using kw-only arguments is not possible if 'run_keyword' accepts no kwargs
-    [Documentation]    FAIL No keyword with name 'No kwargs' found.
+    [Documentation]    FAIL No keyword with name 'No kwargs' found. Verify the keyword name and that required libraries or resource files are imported.
     No kwargs    kwo=value

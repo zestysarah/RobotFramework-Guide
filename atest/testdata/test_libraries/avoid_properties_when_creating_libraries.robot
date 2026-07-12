@@ -34,6 +34,6 @@ Attribute value should be
     END
     TRY
         Run Keyword    ${attr}
-    EXCEPT    No keyword with name '${attr}' found.
+    EXCEPT    No keyword with name '${attr}' found. Verify the keyword name and that required libraries or resource files are imported.
         No Operation
     END

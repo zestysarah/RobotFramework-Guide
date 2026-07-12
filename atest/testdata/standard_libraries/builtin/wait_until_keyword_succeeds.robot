@@ -118,7 +118,7 @@ No retry if keyword name is not string
 Retry if keyword is not found
     [Documentation]    FAIL
     ...    Keyword 'Non Existing KW' failed after retrying for 300 milliseconds. \
-    ...    The last error was: No keyword with name 'Non Existing KW' found.
+    ...    The last error was: No keyword with name 'Non Existing KW' found. Verify the keyword name and that required libraries or resource files are imported.
     Wait Until Keyword Succeeds    0.3s    0.1s    Non Existing KW
 
 Retry if wrong number of arguments

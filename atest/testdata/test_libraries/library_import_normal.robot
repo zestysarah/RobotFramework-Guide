@@ -13,7 +13,7 @@ Normal Library Import
     Directory Should Exist    %{TEMPDIR}
 
 Library Import With Spaces In Name Does Not Work
-    [Documentation]    FAIL No keyword with name 'Get Current Date' found.
+    [Documentation]    FAIL No keyword with name 'Get Current Date' found. Verify the keyword name and that required libraries or resource files are imported.
     Get Current Date
 
 Importing Python Class From Module

@@ -6,7 +6,7 @@ ${STATE}               new
 
 *** Test Cases ***
 Library keyword arguments
-    [Documentation]    FAIL    No keyword with name 'Non-existing' found.
+    [Documentation]    FAIL    No keyword with name 'Non-existing' found. Verify the keyword name and that required libraries or resource files are imported.
     Library keyword    initial    args    are    overwritten
 
 User keyword arguments

@@ -206,7 +206,7 @@ Invalid assign inside loop
     Fail    Not executed
 
 Loop with non-existing keyword
-    [Documentation]    FAIL     No keyword with name 'Non Existing' found.
+    [Documentation]    FAIL     No keyword with name 'Non Existing' found. Verify the keyword name and that required libraries or resource files are imported.
     FOR    ${i}    IN    1    2    3
         Non Existing
     END

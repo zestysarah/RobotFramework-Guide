@@ -16,5 +16,5 @@ Use with incorrect arguments
     Eq    too    many    args
 
 Built-ins not set to attributes are not exposes
-    [Documentation]    FAIL    No keyword with name 'Sum' found.
+    [Documentation]    FAIL    No keyword with name 'Sum' found. Verify the keyword name and that required libraries or resource files are imported.
     Sum

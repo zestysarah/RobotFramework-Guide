@@ -73,7 +73,7 @@ Non-existing variable inside executed keyword
     Run keywords    Passing    Non-existing Variable    Failing
 
 Non-existing keyword
-    [Documentation]    FAIL No keyword with name 'Non-Existing' found.${ATD ERR}
+    [Documentation]    FAIL No keyword with name 'Non-Existing' found. Verify the keyword name and that required libraries or resource files are imported.${ATD ERR}
     Run keywords    Passing    Non-Existing    Non-Existing But Not Executed
 
 Wrong number of arguments to keyword
@@ -97,7 +97,7 @@ In test teardown
     ...
     ...    3) AssertionError
     ...
-    ...    4) No keyword with name 'Non-Existing Keyword' found.
+    ...    4) No keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
     ...    5) IF must have closing END.${ATD ERR}
     No Operation
@@ -110,7 +110,7 @@ In test teardown with non-existing variable in keyword name
     ...    FAIL Teardown failed:
     ...    Several failures occurred:
     ...
-    ...    1) No keyword with name '\${bad}' found.
+    ...    1) No keyword with name '\${bad}' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
     ...    2) AssertionError
     ...

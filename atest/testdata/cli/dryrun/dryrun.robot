@@ -116,9 +116,9 @@ Non-existing variable in user keyword return value
     This is validated
 
 Test Setup And Teardown
-    [Documentation]    FAIL    No keyword with name 'Does not exist' found.\n\n
+    [Documentation]    FAIL    No keyword with name 'Does not exist' found. Verify the keyword name and that required libraries or resource files are imported.\n\n
     ...    Also teardown failed:\n
-    ...    No keyword with name 'Does not exist' found.
+    ...    No keyword with name 'Does not exist' found. Verify the keyword name and that required libraries or resource files are imported.
     [Setup]  Log  Hello Setup
     Does not exist
     This is validated
@@ -126,7 +126,7 @@ Test Setup And Teardown
 
 Keyword Teardown
     [Documentation]    FAIL    Keyword teardown failed:
-    ...    No keyword with name 'Does not exist' found.
+    ...    No keyword with name 'Does not exist' found. Verify the keyword name and that required libraries or resource files are imported.
     Keyword with Teardown
     This is validated
 
@@ -139,7 +139,7 @@ Keyword teardown with existing variable is resolved and executed
     This is validated
 
 Non-existing keyword name
-    [Documentation]    FAIL    No keyword with name 'Does not exist' found.
+    [Documentation]    FAIL    No keyword with name 'Does not exist' found. Verify the keyword name and that required libraries or resource files are imported.
     Does not exist
     This is validated
 
@@ -168,9 +168,9 @@ Multiple Failures
     ...
     ...    3) Keyword 'Some Return Value' expected 2 arguments, got 3.
     ...
-    ...    4) No keyword with name 'Yet another non-existing keyword' found.
+    ...    4) No keyword with name 'Yet another non-existing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
-    ...    5) No keyword with name 'Does not exist' found.
+    ...    5) No keyword with name 'Does not exist' found. Verify the keyword name and that required libraries or resource files are imported.
     Should Be Equal    1
     UK with multiple failures
     Does not exist

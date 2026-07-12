@@ -160,7 +160,7 @@ Expect Error Cannot Catch Syntax Errors
 
 Expect Error Can Catch Non-Syntax Errors
     Run Keyword And Expect Error
-    ...    No keyword with name 'Non existing keyword' found.
+    ...    No keyword with name 'Non existing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     ...    Non existing keyword
 
 Expect Error When Syntax Error In Setting Variables

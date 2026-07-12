@@ -243,7 +243,7 @@ Templates with Run Keyword
     ...
     ...    1) First failure
     ...
-    ...    2) No keyword with name 'Variable content =' found.
+    ...    2) No keyword with name 'Variable content =' found. Verify the keyword name and that required libraries or resource files are imported.
     [Template]    Run Keyword
     Should be equal    42    42
     Fail    First failure

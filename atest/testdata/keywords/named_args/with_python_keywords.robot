@@ -67,7 +67,7 @@ Non-existing argument does not trigger named usage
     Should Be Equal    ${ret}    ä=ö
 
 Run Keyword's own named arguments are not resolved
-    [Documentation]    FAIL No keyword with name 'name=No Operation' found.
+    [Documentation]    FAIL No keyword with name 'name=No Operation' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword    name=No Operation
 
 Inside Run Keyword named arguments are resolved

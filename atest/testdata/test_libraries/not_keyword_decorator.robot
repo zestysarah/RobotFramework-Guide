@@ -10,15 +10,15 @@ In module
     Not exposed in module
 
 Hide imported function
-    [Documentation]    FAIL    No keyword with name 'Abspath' found.
+    [Documentation]    FAIL    No keyword with name 'Abspath' found. Verify the keyword name and that required libraries or resource files are imported.
     Abspath
 
 Set 'robot_not_keyword' attribute directly
-    [Documentation]    FAIL    No keyword with name 'Not exposed by setting attribute' found.
+    [Documentation]    FAIL    No keyword with name 'Not exposed by setting attribute' found. Verify the keyword name and that required libraries or resource files are imported.
     Not exposed by setting attribute
 
 Even '@keyword' cannot disable '@not_keyword'
-    [Documentation]    FAIL    No keyword with name 'Keyword and not keyword' found.
+    [Documentation]    FAIL    No keyword with name 'Keyword and not keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Keyword and not keyword
 
 '@not_keyword' is not exposed
@@ -30,7 +30,7 @@ Even '@keyword' cannot disable '@not_keyword'
     Keyword
 
 '@library' is not exposed
-    [Documentation]    FAIL    No keyword with name 'Library' found.
+    [Documentation]    FAIL    No keyword with name 'Library' found. Verify the keyword name and that required libraries or resource files are imported.
     Library
 
 In class

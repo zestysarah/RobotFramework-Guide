@@ -30,9 +30,9 @@ Types
     Should be equal    ${ret}    ${-42}
 
 __intro__ is not exposed
-    [Documentation]    FAIL No keyword with name '__intro__' found.
+    [Documentation]    FAIL No keyword with name '__intro__' found. Verify the keyword name and that required libraries or resource files are imported.
     __intro__
 
 __init__ is not exposed
-    [Documentation]    FAIL No keyword with name '__init__' found.
+    [Documentation]    FAIL No keyword with name '__init__' found. Verify the keyword name and that required libraries or resource files are imported.
     __init__

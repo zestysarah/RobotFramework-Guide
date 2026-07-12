@@ -1,7 +1,7 @@
 *** Test Cases ***
 Import Library 1
     [Documentation]    Verify that keyword to be imported is not yet available
-    ...                FAIL No keyword with name 'Directory Should Exist' found.
+    ...                FAIL No keyword with name 'Directory Should Exist' found. Verify the keyword name and that required libraries or resource files are imported.
     Directory Should Exist    ${CURDIR}
 
 Import Library 2

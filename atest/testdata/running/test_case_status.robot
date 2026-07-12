@@ -11,7 +11,7 @@ Test Fails
     Fail    failure
 
 Non-Existing Keyword Error
-    [Documentation]    FAIL No keyword with name 'Non Existing KW' found.
+    [Documentation]    FAIL No keyword with name 'Non Existing KW' found. Verify the keyword name and that required libraries or resource files are imported.
     Non Existing KW
 
 Test Setup Passes
@@ -27,7 +27,7 @@ Test Setup Fails
 
 Test Setup Error
     [Documentation]    FAIL Setup failed:
-    ...    No keyword with name 'Non Existing KW' found.
+    ...    No keyword with name 'Non Existing KW' found. Verify the keyword name and that required libraries or resource files are imported.
     [Setup]    Non Existing KW
     No Operation
 
@@ -44,7 +44,7 @@ Test Teardown Fails
 
 Test Teardown Error
     [Documentation]    FAIL Teardown failed:
-    ...    No keyword with name 'Non Existing KW' found.
+    ...    No keyword with name 'Non Existing KW' found. Verify the keyword name and that required libraries or resource files are imported.
     No Operation
     [Teardown]    Non Existing KW
 
@@ -64,7 +64,7 @@ Test Setup And Teardown Pass
 
 Test Teardown is Run When Setup Fails
     [Documentation]    FAIL Setup failed:
-    ...    No keyword with name 'Non Existing Keyword' found.
+    ...    No keyword with name 'Non Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     [Setup]    Non Existing Keyword    whatever
     Fail    This should not be run
     [Teardown]    Log    Hello from teardown!

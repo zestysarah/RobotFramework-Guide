@@ -18,6 +18,7 @@ Robot Framework stands in for a fictional enterprise customer (**Acme**) and its
 | See architecture for the worked example | [`docs/architecture.md`](docs/architecture.md) |
 | Review module and test guidance | [`docs/module-guide.md`](docs/module-guide.md), [`docs/testing-guide.md`](docs/testing-guide.md) |
 | Run documentation impact workflow | [`.cursor/commands/update-docs.md`](.cursor/commands/update-docs.md) (`/update-docs`) |
+| **Presenter demo script** | [`docs/acme-demo-script.md`](docs/acme-demo-script.md) |
 
 **Cursor rules:** [`.cursor/rules/`](.cursor/rules/)
 

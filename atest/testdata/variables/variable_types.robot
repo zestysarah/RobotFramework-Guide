@@ -271,7 +271,7 @@ Embedded arguments
     Embedded type 1 and no type 2
 
 Embedded arguments: With custom regexp
-    [Documentation]    FAIL    No keyword with name 'Embedded type with custom regular expression 1.1' found.
+    [Documentation]    FAIL    No keyword with name 'Embedded type with custom regular expression 1.1' found. Verify the keyword name and that required libraries or resource files are imported.
     Embedded type with custom regular expression 111
     Embedded type with custom regular expression 1.1
 
