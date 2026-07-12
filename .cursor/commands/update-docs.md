@@ -2,15 +2,15 @@
 
 Analyze code changes, determine impacted living documentation, draft updates, and produce a PR-ready summary for human review.
 
-**Documentation owner:** documentation owner (demo role) — all doc PRs require human review before merge.
+**Phase 1 human reviewer:** Maya Chen — all doc PRs require her approval before merge.
 
-**Extends (does not replace):** `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, and `docs/`.
+**Extends (does not replace):** `.cursor/rules/living-knowledge.mdc`, `.cursor/rules/repository-conventions.mdc`, `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, and `docs/`.
 
 ---
 
 ## Instructions
 
-You are updating **living engineering docs** in `docs/`. Follow `.cursor/rules/living-docs.mdc`.
+You are updating **living engineering docs** in `docs/`. Follow `.cursor/rules/living-knowledge.mdc`.
 
 ### Step 1 — Gather changed files
 
@@ -68,9 +68,10 @@ Return to the user:
 
 1. **Impact analysis table** (changed files → doc sections)
 2. **Proposed diffs** (or full updated sections) for each doc
-3. **PR-ready documentation summary** (use template from `living-docs.mdc`)
-4. **Recommended reviewer:** documentation owner (demo role)
-5. **Explicit ask:** "Approve these doc changes to commit/open doc PR?"
+3. **PR-ready documentation summary** (use template from `living-knowledge.mdc`)
+4. **Review package** — full summary using template from `living-knowledge.mdc`
+5. **Recommended reviewer:** Maya Chen (Phase 1 human reviewer)
+6. **Explicit ask:** "Approve these doc changes to commit/open doc PR?"
 
 **Do not commit or merge without human approval.**
 
@@ -99,7 +100,10 @@ Return to the user:
 - docs/doc-change-log.md (new entry)
 
 ### Reviewer
-**documentation owner (demo role)**
+**Maya Chen** (Phase 1 human reviewer)
+
+### Human approval
+**Required:** Yes — do not commit or merge without Maya Chen's approval
 
 ### Checklist
 - [ ] Onboarding examples updated (if applicable)
@@ -131,6 +135,8 @@ Return to the user:
 ## Related commands and rules
 
 - `/onboarding` — guided path from clone to first PR
-- `@living-docs` rule — agent behavior for doc maintenance
+- `/first-contribution` — analyze a change and produce a PR-ready plan
+- `@living-knowledge` — continuous knowledge factory behavior
+- `@repository-conventions` — convention guidance during coding
 - `@robot-framework-onboarding` — contribution guidance during coding
 - `@pr-readiness` — before code PR submission

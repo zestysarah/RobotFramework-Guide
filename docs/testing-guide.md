@@ -2,7 +2,7 @@
 
 **Purpose:** How this repo verifies changes. Required reading before any behavior change.
 
-**Owner:** documentation owner (demo role)
+**Owner:** Maya Chen (Phase 1 reviewer)
 
 **Extends:** [`CONTRIBUTING.rst`](../CONTRIBUTING.rst) testing sections.
 
@@ -107,6 +107,7 @@ CI: `.github/workflows/web_tests.yml` — triggers on `src/web/` changes.
 |----------|--------------|--------|
 | `unit_tests_pr.yml` | `src/**`, `utest/**` | Python 3.8 & 3.13, Ubuntu & Windows |
 | `acceptance_tests_cpython_pr.yml` | `src/**`, `atest/**` | Same |
+| `acme-onboarding-validation.yml` | `docs/**`, `.cursor/**`, worked-example paths | Ubuntu, Python 3.13 |
 | `web_tests.yml` | `src/web/**` | Node 16, Jest |
 
 Acceptance CI uses `--exclude no-ci` (skips manual/telnet tests).
@@ -122,7 +123,7 @@ Acceptance CI uses `--exclude no-ci` (skips manual/telnet tests).
 | `src/robot/parsing/` | `python utest/run.py -v parsing` + `atest/robot/parsing/...` |
 | `src/robot/libraries/BuiltIn.py` | `utest/` + `atest/robot/standard_libraries/builtin/...` |
 | `src/web/` | `npm test` |
-| Docs only (`docs/`) | No code tests; Maya reviews accuracy |
+| Docs only (`docs/`) | No code tests; Maya Chen reviews accuracy |
 
 Always run `invoke format` on touched Python before push.
 

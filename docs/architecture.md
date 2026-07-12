@@ -4,7 +4,7 @@
 
 **Complements:** [`doc/userguide/`](../doc/userguide/) (user-facing) and [`doc/api/`](../doc/api/) (Sphinx API reference).
 
-**Owner:** documentation owner (demo role) · **Last reviewed:** 2026-07-10
+**Owner:** Maya Chen (Phase 1 reviewer) · **Last reviewed:** 2026-07-10
 
 ---
 
