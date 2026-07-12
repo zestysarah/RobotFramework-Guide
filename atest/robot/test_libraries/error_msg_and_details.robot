@@ -78,7 +78,7 @@ No Details For Timeouts
 
 No Details For Non Existing Keywords
     [Template]    Verify Test Case, Error In Log And No Details
-    Non existing Keyword    No keyword with name 'Non Existing Keyword' found.
+    Non existing Keyword    No keyword with name 'Non Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
 
 No Details For Non Existing Variables
     [Template]    Verify Test Case, Error In Log And No Details

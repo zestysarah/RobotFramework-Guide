@@ -19,7 +19,7 @@ Reloading changes args
     Original 1    now    this    fails
 
 Reloading can remove a keyword
-    [Documentation]    FAIL STARTS:No keyword with name 'Original 2' found. Verify the keyword name and that required libraries or resource files are imported.
+    [Documentation]    FAIL STARTS:No keyword with name 'Original 2' found. Did you mean:
     Original 2    takes one argument
     Remove keyword    Original 2
     Reload library    Reloadable

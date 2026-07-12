@@ -223,11 +223,11 @@ In dry-run
     ...    FOR and CONTINUE
     ...    WHILE and BREAK
     ...    GROUP
-    ...    Second One=FAIL:Several failures occurred:\n\n1) No keyword with name 'Not executed' found.\n\n2) No keyword with name 'Not executed' found.
+    ...    Second One=FAIL:Several failures occurred:\n\n1) No keyword with name 'Not executed' found. Verify the keyword name and that required libraries or resource files are imported.\n\n2) No keyword with name 'Not executed' found. Verify the keyword name and that required libraries or resource files are imported.
     ...    Test with failing setup=PASS
     ...    Test with failing teardown=PASS
     ...    Failing test with failing teardown=PASS
-    ...    FOR IN RANGE=FAIL:No keyword with name 'Not executed!' found.
+    ...    FOR IN RANGE=FAIL:No keyword with name 'Not executed!' found. Verify the keyword name and that required libraries or resource files are imported.
     ...    Failure=PASS
     ...    Syntax error=FAIL:Several failures occurred:\n\n1) Non-existing setting 'Bad'.\n\n2) Non-existing setting 'Ooops'.
 
