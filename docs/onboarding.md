@@ -7,14 +7,14 @@
 - [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) — pre-submit review gate
 - Official upstream docs: [`CONTRIBUTING.rst`](../CONTRIBUTING.rst), [`doc/userguide/`](../doc/userguide/)
 
-**Documentation owner / Phase 1 reviewer:** Maya Chen (fictional staff engineer in the Acme scenario)
+**Documentation owner / reviewer:** documentation owner (demo role — fictional staff engineer in the Acme scenario)
 
 ---
 
 ## Day 0: Environment (30 minutes)
 
 ```bash
-git clone https://github.com/zestysarah/RobotFramework-Guide.git
+git clone https://github.com/<org>/RobotFramework-Guide.git
 cd RobotFramework-Guide
 python3 -m pip install -r requirements-dev.txt
 python3 -m pip install -r utest/requirements.txt
@@ -101,7 +101,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 - [ ] Unit tests pass: `python utest/run.py -v <area>`
 - [ ] Acceptance tests pass for affected area
 - [ ] PR links issue; includes before/after for user-visible changes
-- [ ] If code changed public behavior → run `/update-docs` and open doc PR for Maya Chen review
+- [ ] If code changed public behavior → run `/update-docs` and open doc PR for documentation owner review
 
 ---
 
@@ -110,11 +110,9 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 | Resource | When to use |
 |----------|-------------|
 | `/onboarding` command | Day 0–3 — guided path from clone to first PR |
-| `/first-contribution` command | When planning a specific change — PR-ready plan |
-| `repository-conventions.mdc` | Always — repository conventions and guardrails |
 | `robot-framework-onboarding.mdc` | Always — guides safe contributions |
 | `pr-readiness.mdc` | Before opening PR |
-| `living-knowledge.mdc` | When updating engineering docs |
+| `living-docs.mdc` | When updating engineering docs |
 | `/update-docs` command | After code merge or alongside code PR |
 
 ---
@@ -122,8 +120,8 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 ## Escalation
 
 - **Architecture / scope questions:** `#devel` on [Robot Framework Slack](https://slack.robotframework.org)
-- **Internal onboarding docs:** Maya Chen (Phase 1 reviewer)
-- **Living doc updates:** Open doc PR; do not edit docs silently in code PRs without Maya Chen's review
+- **Internal onboarding docs:** documentation owner (demo role)
+- **Living doc updates:** Open doc PR; do not edit docs silently in code PRs without review
 
 ---
 

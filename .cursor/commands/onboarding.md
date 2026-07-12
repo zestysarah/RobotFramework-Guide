@@ -2,9 +2,9 @@
 
 Guide a new contributor from clone to a safe first PR using the living docs and Cursor rules in this repository.
 
-**Phase 1 human reviewer:** Maya Chen — all doc PRs require her approval before merge.
+**Documentation owner:** documentation owner (demo role) — all doc PRs require human review before merge.
 
-**Primary context:** `docs/onboarding.md`, `.cursor/rules/repository-conventions.mdc`, `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`
+**Primary context:** `docs/onboarding.md`, `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`
 
 ---
 
@@ -17,7 +17,7 @@ You are helping a new engineer onboard to Robot Framework in this demo repositor
 Verify or guide setup from `docs/onboarding.md` (Day 0):
 
 ```bash
-git clone https://github.com/zestysarah/RobotFramework-Guide.git
+git clone https://github.com/<org>/RobotFramework-Guide.git
 cd RobotFramework-Guide
 python3 -m pip install -r requirements-dev.txt
 python3 -m pip install -r utest/requirements.txt
@@ -76,7 +76,7 @@ Before coding, provide:
 
 Run the **PR Readiness Review** per `.cursor/rules/pr-readiness.mdc` before suggesting the engineer open a PR.
 
-If the change affects documented behavior, recommend `/update-docs` and a separate doc PR for Maya Chen to review.
+If the change affects documented behavior, recommend `/update-docs` and a separate doc PR for the documentation owner (demo role) to review.
 
 ---
 
@@ -112,9 +112,7 @@ Return to the user:
 
 ## Related commands and rules
 
-- `/first-contribution` — analyze a change and produce a PR-ready plan
-- `@repository-conventions` — always-on convention guidance
 - `@robot-framework-onboarding` — always-on contribution guidance
 - `@pr-readiness` — pre-submit review gate
 - `/update-docs` — documentation impact after code changes
-- `@living-knowledge` — continuous knowledge factory behavior
+- `@living-docs` — doc maintenance behavior

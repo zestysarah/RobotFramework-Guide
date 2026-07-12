@@ -2,7 +2,7 @@
 
 **Purpose:** Answer "where do I edit?" for common contribution types.
 
-**Owner:** Maya Chen (Phase 1 reviewer)
+**Owner:** documentation owner (demo role)
 
 ---
 
