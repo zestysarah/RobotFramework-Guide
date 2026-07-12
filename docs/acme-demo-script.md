@@ -8,9 +8,23 @@
 **Repo:** https://github.com/zestysarah/RobotFramework-Guide  
 **PR:** https://github.com/zestysarah/RobotFramework-Guide/pull/3
 
+### Where to be (legend)
+
+Throughout this script, **Where:** labels tell the presenter which surface should be active:
+
+| Label | Surface |
+|-------|---------|
+| **Cursor** | IDE — editor, file tree, Agent chat |
+| **Browser** | GitHub — PR page, Checks tab, Actions |
+| **Terminal** | Shell in repo root (Cursor integrated terminal or external) |
+
+Some steps use more than one surface; order is listed left to right (e.g. **Terminal → Cursor**).
+
 ---
 
 ## Problem statement (say this first)
+
+**Where:** Cursor (any view — narration only)
 
 > "New engineers at Acme take too long to understand a large, convention-heavy internal library and make a meaningful, production-ready contribution. Senior engineers get interrupted constantly for architecture, testing, and CI questions."
 
@@ -24,22 +38,24 @@
 
 ## Pre-flight checklist (do before the screen)
 
-- [ ] Cursor open on `demo/acme-continuous-knowledge-factory` branch (or `main` after merge)
-- [ ] Terminal ready in repo root
-- [ ] Browser tab: [PR #3](https://github.com/zestysarah/RobotFramework-Guide/pull/3)
-- [ ] Browser tab: PR **Checks** → confirm **Acme Onboarding Validation** is green
-- [ ] Quick local verify (optional backup if CI is slow):
+- [ ] **[Cursor]** Cursor open on `demo/acme-continuous-knowledge-factory` branch (or `main` after merge)
+- [ ] **[Terminal]** Terminal ready in repo root
+- [ ] **[Browser]** Browser tab: [PR #3](https://github.com/zestysarah/RobotFramework-Guide/pull/3)
+- [ ] **[Browser]** Browser tab: PR **Checks** → confirm **Acme Onboarding Validation** is green
+- [ ] **[Terminal]** Quick local verify (optional backup if CI is slow):
 
 ```bash
 python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 # Expected: 53 tests, 53 passed
 ```
 
-- [ ] **Do not click "Update branch" on the PR** — it reintroduces anonymous org placeholders and breaks guardrails
+- [ ] **[Browser]** **Do not click "Update branch" on the PR** — it reintroduces anonymous org placeholders and breaks guardrails
 
 ---
 
 ## What NOT to browse live
+
+**Where:** Cursor (narration — stay out of these paths)
 
 | Path | Why |
 |------|-----|
@@ -53,9 +69,12 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 
 # Solution 1: Understand the Ecosystem (~8 min)
 
+**Where:** Cursor  
 **Goal:** Show how a new engineer learns architecture, conventions, testing, and CI without pinging seniors.
 
 ## 1.1 Frame the knowledge layer (1 min)
+
+**Where:** Cursor (editor)
 
 **Open:** `README.md` → scroll to **Demo layer**
 
@@ -68,6 +87,8 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 - `.cursor/commands/` — repeatable workflows
 
 ## 1.2 Show Cursor Rules (2 min)
+
+**Where:** Cursor (editor — split view)
 
 **Open in split view:**
 
@@ -86,6 +107,8 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 - **Human approval before merge** → Maya Chen
 
 ## 1.3 Run `/onboarding` (4 min)
+
+**Where:** Cursor (Agent chat → editor)
 
 **In Cursor chat, run the command:** `/onboarding`
 
@@ -112,6 +135,8 @@ Walk me from clone to a safe first PR. Use only repository context.
 
 ## 1.4 Quick doc tour (1 min)
 
+**Where:** Cursor (editor)
+
 **Skim:** `docs/module-guide.md` — "where do I edit?"  
 **Skim:** `docs/testing-guide.md` — utest vs atest two-layer pattern
 
@@ -122,14 +147,19 @@ Walk me from clone to a safe first PR. Use only repository context.
 
 # Solution 2: Make a Meaningful Contribution (~10 min)
 
+**Where:** Cursor → Terminal → Browser  
 **Goal:** Show Agent Mode producing a production-ready plan with tests, CI, and PR guardrails.
 
 ## 2.1 Set the scenario (30 sec)
+
+**Where:** Cursor (narration only)
 
 **Say:**
 > "A new engineer wants to improve the keyword-not-found error message. Let's use `/first-contribution` — not to re-implement our completed demo, but to show how Cursor plans any change safely."
 
 ## 2.2 Run `/first-contribution` (5 min)
+
+**Where:** Cursor (Agent chat + editor tabs)
 
 **In Cursor chat:**
 
@@ -161,6 +191,8 @@ what files are impacted, what tests do I run, and what CI will trigger?
 
 ## 2.3 Show the completed worked example (2 min)
 
+**Where:** Cursor (editor)
+
 **Say:**
 > "We already shipped this change in the repo. Let me show the finished artifact."
 
@@ -178,6 +210,8 @@ raise KeywordError(
 
 ## 2.4 Run the narrow test live (2 min)
 
+**Where:** Terminal
+
 **In terminal:**
 
 ```bash
@@ -189,6 +223,8 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 
 ## 2.5 Show PR + CI (30 sec)
 
+**Where:** Browser
+
 **Switch to browser:** [PR #3](https://github.com/zestysarah/RobotFramework-Guide/pull/3)
 
 **Say:**
@@ -198,9 +234,12 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 
 # Solution 3: Continuous Knowledge Factory (~7 min)
 
+**Where:** Cursor → Terminal → Browser  
 **Goal:** Show code changes triggering doc updates, a review package, and human approval.
 
 ## 3.1 Frame the problem (30 sec)
+
+**Where:** Cursor (editor)
 
 **Say:**
 > "Code merged Friday. Onboarding doc stale Monday. New engineer follows outdated test commands. The Knowledge Factory closes that loop."
@@ -208,6 +247,8 @@ python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 **Open:** `.cursor/rules/living-knowledge.mdc` → **Impact map**
 
 ## 3.2 Run `/update-docs` against a real diff (4 min)
+
+**Where:** Terminal → Cursor (Agent chat)
 
 **In terminal, show the diff:**
 
@@ -241,12 +282,16 @@ Do not commit without my approval.
 
 ## 3.3 Show the governance trail (1 min)
 
+**Where:** Cursor (editor)
+
 **Open:** `docs/doc-change-log.md`
 
 **Say:**
 > "Every doc update is auditable — trigger PR, doc PR, reviewer, one-sentence summary."
 
 ## 3.4 Show Acme CI artifact (1 min)
+
+**Where:** Browser
 
 **In PR Checks → Acme Onboarding Validation → PR Readiness Summary**
 
@@ -262,12 +307,16 @@ Do not commit without my approval.
 
 ## 3.5 Maya's approval step (30 sec)
 
+**Where:** Cursor (narration only)
+
 **Say:**
 > "In production, Maya Chen is Phase 1 for doc and governance changes. She approves the review package in the doc PR. Code PRs go through the PR readiness gate separately. Two tracks, one standard."
 
 ---
 
 # Close (~2 min)
+
+**Where:** Cursor (narration only)
 
 ## Outcome summary
 
@@ -281,6 +330,7 @@ Do not commit without my approval.
 
 ## If asked "what would you do next?"
 
+**Say:**
 - Merge PR #3 into `main` (fixes anonymous org placeholders on default branch)
 - Add more worked examples using the same pattern
 - Wire Slack notification when `acme-pr-readiness-summary` artifact uploads
@@ -290,17 +340,21 @@ Do not commit without my approval.
 
 # Backup plans
 
-| If this happens… | Do this… |
-|------------------|----------|
-| Acme CI still running | Show local test command (53/53); open prior green run in Actions |
-| Agent is slow | Show pre-generated output from command files directly |
-| Slash commands not set up | Paste prompts from **Or paste this prompt** blocks above |
-| Someone asks about 15k commits | "Upstream history on purpose — judge the demo layer" |
-| Guardrails failed | Explain org-placeholder regression from "Update branch"; show fix commit `0151c2a47` |
+**Where:** Reference — switch to the surface noted in each row
+
+| If this happens… | Do this… | Where |
+|------------------|----------|-------|
+| Acme CI still running | Show local test command (53/53); open prior green run in Actions | Terminal → Browser |
+| Agent is slow | Show pre-generated output from command files directly | Cursor |
+| Slash commands not set up | Paste prompts from **Or paste this prompt** blocks above | Cursor |
+| Someone asks about 15k commits | "Upstream history on purpose — judge the demo layer" | Cursor (narration) |
+| Guardrails failed | Explain org-placeholder regression from "Update branch"; show fix commit `0151c2a47` | Browser → Cursor |
 
 ---
 
 # Quick-reference prompts (copy-paste)
+
+**Where:** Cursor (Agent chat)
 
 ### Onboarding
 ```
@@ -332,6 +386,8 @@ Return Pass or Needs Work with a final checklist.
 ---
 
 ## Related
+
+**Where:** Cursor or Browser (reference links — not part of live demo)
 
 - [10-minute highlight reel](acme-demo-10min-reel.md)
 - [Pre-flight checklist](acme-demo-prep-checklist.md)
