@@ -4,6 +4,7 @@
 **Audience:** Cursor technical screen reviewers  
 **Customer:** Acme (fictional) — large, convention-heavy internal library  
 **Duration:** ~25 minutes (with 5-minute buffer)  
+**Short reel:** [10-minute highlight reel](acme-demo-10min-reel.md) · [Pre-flight checklist](acme-demo-prep-checklist.md)  
 **Repo:** https://github.com/zestysarah/RobotFramework-Guide  
 **PR:** https://github.com/zestysarah/RobotFramework-Guide/pull/3
 
@@ -332,6 +333,8 @@ Return Pass or Needs Work with a final checklist.
 
 ## Related
 
+- [10-minute highlight reel](acme-demo-10min-reel.md)
+- [Pre-flight checklist](acme-demo-prep-checklist.md)
 - [Onboarding](onboarding.md)
 - [Architecture](architecture.md)
 - [Testing guide](testing-guide.md)

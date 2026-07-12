@@ -117,6 +117,8 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 | `living-knowledge.mdc` | When updating engineering docs |
 | `/update-docs` command | After code merge or alongside code PR |
 | [Acme demo script](acme-demo-script.md) | Live technical screen — presenter walkthrough |
+| [Acme 10-min reel](acme-demo-10min-reel.md) | Condensed highlight reel + terminal moments |
+| [Acme prep checklist](acme-demo-prep-checklist.md) | One-page pre-flight before screen share |
 
 ---
 
