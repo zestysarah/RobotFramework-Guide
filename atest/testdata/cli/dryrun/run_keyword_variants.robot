@@ -10,7 +10,7 @@ Run Keyword With Keyword with Invalid Number of Arguments
     Run Keyword    Log
 
 Run Keyword With Missing Keyword
-    [Documentation]  FAIL No keyword with name 'Missing' found.
+    [Documentation]  FAIL No keyword with name 'Missing' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword    Missing
 
 Keywords with variable in name are ignored
@@ -70,7 +70,7 @@ Run Keywords When One Keyword Fails
 Run Keywords When Multiple Keyword Fails
     [Documentation]  FAIL  Several failures occurred:\n\n
     ...  1) ${LOG GOT WRONG ARGS} 0.\n\n
-    ...  2) No keyword with name 'Missing' found.
+    ...  2) No keyword with name 'Missing' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords  Fail  No Operation  Log  UK  Missing
 
 Run Keywords With Arguments When All Keywords Pass
@@ -83,7 +83,7 @@ Run Keywords With Arguments When One Keyword Fails
 Run Keywords With Arguments When Multiple Keyword Fails
     [Documentation]  FAIL  Several failures occurred:\n\n
     ...  1) ${LOG GOT WRONG ARGS} 8.\n\n
-    ...  2) No keyword with name 'Unknown Keyword' found.
+    ...  2) No keyword with name 'Unknown Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords
     ...    Log    msg    DEBUG    and    too    many    args    we    have
     ...    AND
@@ -121,7 +121,7 @@ Run Keyword If with ELSE
     [Documentation]  FAIL  Several failures occurred:\n\n
     ...  1) ${LOG GOT WRONG ARGS} 0.\n\n
     ...  2) ${UK GOT WRONG ARGS} 1.\n\n
-    ...  3) No keyword with name 'Non Existing' found.\n\n
+    ...  3) No keyword with name 'Non Existing' found. Verify the keyword name and that required libraries or resource files are imported.\n\n
     ...  4) ${LOG GOT WRONG ARGS} 8.
     Run Keyword If    expression    No Operation    ELSE    UK
     RunKeywordIf      expression    Log             ELSE    No Operation
@@ -132,7 +132,7 @@ Run Keyword If with ELSE IF
     [Documentation]  FAIL  Several failures occurred:\n\n
     ...  1) ${LOG GOT WRONG ARGS} 0.\n\n
     ...  2) ${UK GOT WRONG ARGS} 1.\n\n
-    ...  3) No keyword with name 'Non Existing' found.\n\n
+    ...  3) No keyword with name 'Non Existing' found. Verify the keyword name and that required libraries or resource files are imported.\n\n
     ...  4) ${LOG GOT WRONG ARGS} 8.
     Run Keyword If    expr    No Operation    ELSE IF    expr    UK
     Run Keyword If    expr    Log             ELSE IF    expr    No Operation
@@ -143,7 +143,7 @@ Run Keyword If with ELSE IF and ELSE
     [Documentation]  FAIL  Several failures occurred:\n\n
     ...  1) ${LOG GOT WRONG ARGS} 0.\n\n
     ...  2) ${UK GOT WRONG ARGS} 2.\n\n
-    ...  3) No keyword with name 'not found kw' found.\n\n
+    ...  3) No keyword with name 'not found kw' found. Verify the keyword name and that required libraries or resource files are imported.\n\n
     ...  4) ${LOG GOT WRONG ARGS} 10.
     Run Keyword If    expr    Log
     ...    ELSE IF    expr    UK    1    2
@@ -217,7 +217,7 @@ Test Teardown Related Run Keyword Variants
 
 Given/When/Then
     [Documentation]  FAIL  Several failures occurred:\n\n
-    ...    1) No keyword with name 'Nonex' found.\n\n
+    ...    1) No keyword with name 'Nonex' found. Verify the keyword name and that required libraries or resource files are imported.\n\n
     ...    2) Keyword 'BuiltIn.Convert To Integer' expected 1 to 2 arguments, got 0.
     Given run keyword if    True    Log     This is really strange usage.....
     When run keyword if    expr

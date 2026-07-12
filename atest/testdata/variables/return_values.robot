@@ -266,11 +266,11 @@ Failing Keyword And Teardown
     [Teardown]    Fail    Teardown is executed normally. But fails...
 
 Non-existing keyword 1
-    [Documentation]    FAIL No keyword with name 'I do not exist' found.
+    [Documentation]    FAIL No keyword with name 'I do not exist' found. Verify the keyword name and that required libraries or resource files are imported.
     ${x} =    I do not exist
 
 Non-existing keyword 2
-    [Documentation]    FAIL No keyword with name 'I do not exist either' found.
+    [Documentation]    FAIL No keyword with name 'I do not exist either' found. Verify the keyword name and that required libraries or resource files are imported.
     ${x}      I do not exist either
 
 Assign Mark Without Space
@@ -358,15 +358,15 @@ Invalid type error is catchable
     ...    Fail    Also this is executed!
 
 Invalid assign
-    [Documentation]    FAIL No keyword with name '\${oops' found.
+    [Documentation]    FAIL No keyword with name '\${oops' found. Verify the keyword name and that required libraries or resource files are imported.
     ${oops    Set Variable    whatever
 
 Invalid assign with assign mark
-    [Documentation]    FAIL No keyword with name '\${oops=' found.
+    [Documentation]    FAIL No keyword with name '\${oops=' found. Verify the keyword name and that required libraries or resource files are imported.
     ${oops=    Set Variable    whatever
 
 Too many assign marks
-    [Documentation]    FAIL No keyword with name '\${oops}==' found.
+    [Documentation]    FAIL No keyword with name '\${oops}==' found. Verify the keyword name and that required libraries or resource files are imported.
     ${oops}==    Set Variable    whatever
 
 Item assign to scalar dictionary

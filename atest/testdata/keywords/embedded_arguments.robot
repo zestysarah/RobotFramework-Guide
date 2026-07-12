@@ -87,7 +87,7 @@ Non-Existing Variable in Embedded Arguments and in Positional Arguments
     User ${nonex emb} Selects ${variables} From Webshop    ${nonex pos}
 
 Custom Embedded Argument Regexp
-    [Documentation]    FAIL No keyword with name 'Result of a + b is fail' found.
+    [Documentation]    FAIL No keyword with name 'Result of a + b is fail' found. Verify the keyword name and that required libraries or resource files are imported.
     I execute "foo"
     I execute "bar" with "zap"
     Result of 1 + 1 is 2
@@ -173,12 +173,12 @@ Embedded Arguments Syntax Is Case Insensitive
     x gets y FROM THE z
 
 Embedded Arguments Syntax is Space Sensitive
-    [Documentation]    FAIL No keyword with name 'User Janne Selects x fromwebshop' found.
+    [Documentation]    FAIL No keyword with name 'User Janne Selects x fromwebshop' found. Verify the keyword name and that required libraries or resource files are imported.
     User Janne Selects x from webshop
     User Janne Selects x fromwebshop
 
 Embedded Arguments Syntax is Underscore Sensitive
-    [Documentation]    FAIL No keyword with name 'User Janne Selects x from_webshop' found.
+    [Documentation]    FAIL No keyword with name 'User Janne Selects x from_webshop' found. Verify the keyword name and that required libraries or resource files are imported.
     User Janne Selects x from webshop
     User Janne Selects x from_webshop
 

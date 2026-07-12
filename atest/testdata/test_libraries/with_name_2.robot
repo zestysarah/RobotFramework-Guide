@@ -20,7 +20,7 @@ ${VAR}            VAR
 
 *** Test Cases ***
 No Arguments
-    [Documentation]    FAIL No keyword with name 'OperatingSystem.Should Exist' found.
+    [Documentation]    FAIL No keyword with name 'OperatingSystem.Should Exist' found. Verify the keyword name and that required libraries or resource files are imported.
     OS.Directory Should Exist    .
     Should Exist    .
     OperatingSystem.Should Exist    .
@@ -85,7 +85,7 @@ Correct Error When Using Keyword From Same Library With Different Names Without 
     Parameters
 
 Dynamic Library
-    [Documentation]    FAIL No keyword with name 'RunKeywordLibrary.Run Keyword That Passes' found.
+    [Documentation]    FAIL No keyword with name 'RunKeywordLibrary.Run Keyword That Passes' found. Verify the keyword name and that required libraries or resource files are imported.
     dynamic.Run Keyword That Passes    arg1    arg2
     RunKeywordLibrary.Run Keyword That Passes
 

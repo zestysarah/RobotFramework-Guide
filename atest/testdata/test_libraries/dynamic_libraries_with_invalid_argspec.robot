@@ -47,5 +47,5 @@ Keywords with valid arg spec can be used
 Keyword Should Not Exist
     [Arguments]    ${name}
     Run Keyword And Expect Error
-    ...    No keyword with name '${name}' found.
+    ...    No keyword with name '${name}' found. Verify the keyword name and that required libraries or resource files are imported.
     ...    Keyword Should Exist    ${name}

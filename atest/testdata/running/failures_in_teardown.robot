@@ -112,7 +112,7 @@ Execution Continues After Keyword Errors
     [Documentation]    FAIL    Teardown failed:
     ...    Several failures occurred:
     ...
-    ...    1) No keyword with name 'Keyword Missing' found.
+    ...    1) No keyword with name 'Keyword Missing' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
     ...    2) Multiple keywords with name 'Keyword In Both Resources' found. Give the full name of the keyword you want to use:
     ...    ${SPACE*4}my_resource_1.Keyword In Both Resources

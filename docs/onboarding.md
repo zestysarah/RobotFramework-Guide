@@ -7,14 +7,14 @@
 - [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) — pre-submit review gate
 - Official upstream docs: [`CONTRIBUTING.rst`](../CONTRIBUTING.rst), [`doc/userguide/`](../doc/userguide/)
 
-**Documentation owner / reviewer:** documentation owner (demo role — fictional staff engineer in the Acme scenario)
+**Documentation owner / Phase 1 reviewer:** Maya Chen (fictional staff engineer in the Acme scenario)
 
 ---
 
 ## Day 0: Environment (30 minutes)
 
 ```bash
-git clone https://github.com/<org>/RobotFramework-Guide.git
+git clone https://github.com/zestysarah/RobotFramework-Guide.git
 cd RobotFramework-Guide
 python3 -m pip install -r requirements-dev.txt
 python3 -m pip install -r utest/requirements.txt
@@ -101,7 +101,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 - [ ] Unit tests pass: `python utest/run.py -v <area>`
 - [ ] Acceptance tests pass for affected area
 - [ ] PR links issue; includes before/after for user-visible changes
-- [ ] If code changed public behavior → run `/update-docs` and open doc PR for documentation owner review
+- [ ] If code changed public behavior → run `/update-docs` and open doc PR for Maya Chen review
 
 ---
 
@@ -110,18 +110,23 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 | Resource | When to use |
 |----------|-------------|
 | `/onboarding` command | Day 0–3 — guided path from clone to first PR |
+| `/first-contribution` command | When planning a specific change — PR-ready plan |
+| `repository-conventions.mdc` | Always — repository conventions and guardrails |
 | `robot-framework-onboarding.mdc` | Always — guides safe contributions |
 | `pr-readiness.mdc` | Before opening PR |
-| `living-docs.mdc` | When updating engineering docs |
+| `living-knowledge.mdc` | When updating engineering docs |
 | `/update-docs` command | After code merge or alongside code PR |
+| [Acme demo script](acme-demo-script.md) | Live technical screen — presenter walkthrough |
+| [Acme 10-min reel](acme-demo-10min-reel.md) | Condensed highlight reel + terminal moments |
+| [Acme prep checklist](acme-demo-prep-checklist.md) | One-page pre-flight before screen share |
 
 ---
 
 ## Escalation
 
 - **Architecture / scope questions:** `#devel` on [Robot Framework Slack](https://slack.robotframework.org)
-- **Internal onboarding docs:** documentation owner (demo role)
-- **Living doc updates:** Open doc PR; do not edit docs silently in code PRs without review
+- **Internal onboarding docs:** Maya Chen (Phase 1 reviewer)
+- **Living doc updates:** Open doc PR; do not edit docs silently in code PRs without Maya Chen's review
 
 ---
 
@@ -131,3 +136,4 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 - [Module guide](module-guide.md)
 - [Testing guide](testing-guide.md)
 - [Documentation change log](doc-change-log.md)
+- [Acme demo script](acme-demo-script.md) — live screen walkthrough

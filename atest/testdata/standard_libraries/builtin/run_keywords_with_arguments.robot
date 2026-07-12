@@ -29,27 +29,27 @@ Should support keywords and arguments from variables
     ...    @{EMPTY}    Should Be Equal As Integers    ${1}    @{EMPTY}    1
 
 AND must be upper case
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    Log Many    this    and    that    AND    no kw
 
 AND must be whitespace sensitive
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    Log Many    this    A ND    that    AND    no kw
 
 Escaped AND
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    Log Many    this    \AND    that    AND    no kw
 
 AND from Variable
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    Log Many    this    ${AND VARIABLE}    that    AND    no kw
 
 AND in List Variable
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    @{LIST VARIABLE}    AND    no kw
 
 Escapes in List Variable should be handled correctly
-    [Documentation]    FAIL  No keyword with name 'no kw' found.
+    [Documentation]    FAIL  No keyword with name 'no kw' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keywords    Log Many    @{ESCAPED}    AND    no kw
 
 AND as last argument should raise an error
@@ -76,7 +76,7 @@ In test teardown with non-existing variable in keyword name
     ...    FAIL Teardown failed:
     ...    Several failures occurred:
     ...
-    ...    1) No keyword with name '\${bad}' found.
+    ...    1) No keyword with name '\${bad}' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
     ...    2) Executed
     ...

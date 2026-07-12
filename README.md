@@ -13,10 +13,12 @@ Robot Framework stands in for a fictional enterprise customer (**Acme**) and its
 | If you want to… | Open |
 |-----------------|------|
 | Run onboarding workflow | [`.cursor/commands/onboarding.md`](.cursor/commands/onboarding.md) (`/onboarding`) |
+| Plan a first contribution | [`.cursor/commands/first-contribution.md`](.cursor/commands/first-contribution.md) (`/first-contribution`) |
 | Understand the demo | [`docs/onboarding.md`](docs/onboarding.md) |
 | See architecture for the worked example | [`docs/architecture.md`](docs/architecture.md) |
 | Review module and test guidance | [`docs/module-guide.md`](docs/module-guide.md), [`docs/testing-guide.md`](docs/testing-guide.md) |
 | Run documentation impact workflow | [`.cursor/commands/update-docs.md`](.cursor/commands/update-docs.md) (`/update-docs`) |
+| **Presenter demo script** | [`docs/acme-demo-script.md`](docs/acme-demo-script.md) |
 
 **Cursor rules:** [`.cursor/rules/`](.cursor/rules/)
 
@@ -27,8 +29,8 @@ Robot Framework stands in for a fictional enterprise customer (**Acme**) and its
 These paths contain the onboarding workflow artifact:
 
 - `docs/` — living engineering docs (architecture, module guide, testing guide)
-- `.cursor/rules/` — repository conventions, PR readiness, living-docs governance
-- `.cursor/commands/` — `/onboarding` and `/update-docs` slash commands
+- `.cursor/rules/` — repository conventions, PR readiness, living knowledge governance
+- `.cursor/commands/` — `/onboarding`, `/first-contribution`, and `/update-docs` slash commands
 - `src/robot/running/namespace.py` — worked example: keyword-not-found import-hint suffix
 - `atest/testdata/keywords/keyword_recommendations.robot` — acceptance expectations for the example
 
@@ -51,7 +53,7 @@ For reviewers: judge the prototype by the **demo layer** and **recent commits**,
 ## Clone and verify
 
 ```bash
-git clone https://github.com/<org>/RobotFramework-Guide.git
+git clone https://github.com/zestysarah/RobotFramework-Guide.git
 cd RobotFramework-Guide
 
 python3 -m pip install -r requirements-dev.txt

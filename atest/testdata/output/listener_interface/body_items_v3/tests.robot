@@ -13,7 +13,7 @@ User keyword
     User keyword
 
 Non-existing keyword
-    [Documentation]    FAIL No keyword with name 'Non-existing keyword' found.
+    [Documentation]    FAIL No keyword with name 'Non-existing keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Non-existing keyword
     Non-existing keyword 2
 

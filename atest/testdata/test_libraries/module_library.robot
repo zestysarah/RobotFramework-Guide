@@ -45,7 +45,7 @@ Variable Arguments
     Should Be Equal  ${sum}  ${55}
 
 Only Methods And Functions Are Keywords
-    [Documentation]  FAIL No keyword with name 'Attribute' found.
+    [Documentation]  FAIL No keyword with name 'Attribute' found. Verify the keyword name and that required libraries or resource files are imported.
     Attribute
 
 Class Methods In Module Library Are Not Keywords
@@ -57,7 +57,7 @@ Functions starting with underscore are not keywords
     _not_keyword
 
 If __all__ is present, only functions listed there are available 1
-    [Documentation]  FAIL No keyword with name 'Not in all' found.
+    [Documentation]  FAIL No keyword with name 'Not in all' found. Verify the keyword name and that required libraries or resource files are imported.
     ${path} =  Join with execdir  xxx
     Should Be Equal  ${path}  ${EXECDIR}${/}xxx
     ${path} =  Abspath  .
@@ -65,15 +65,15 @@ If __all__ is present, only functions listed there are available 1
     Not in all
 
 If __all__ is present, only functions listed there are available 2
-    [Documentation]  FAIL No keyword with name 'Join' found.
+    [Documentation]  FAIL No keyword with name 'Join' found. Verify the keyword name and that required libraries or resource files are imported.
     Join  arg1  arg2
 
 If __all__ is present, only functions listed there are available 3
-    [Documentation]  FAIL No keyword with name 'attr_is_not_kw' found.
+    [Documentation]  FAIL No keyword with name 'attr_is_not_kw' found. Verify the keyword name and that required libraries or resource files are imported.
     attr_is_not_kw
 
 If __all__ is present, only functions listed there are available 4
-    [Documentation]  FAIL No keyword with name '_not_kw_even_if_listed_in_all' found.
+    [Documentation]  FAIL No keyword with name '_not_kw_even_if_listed_in_all' found. Verify the keyword name and that required libraries or resource files are imported.
     _not_kw_even_if_listed_in_all
 
 Class Method Assigned To Module Variable

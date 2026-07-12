@@ -536,12 +536,12 @@ Invalid kwonly
     Kwonly               argument=${NONE}          type=float    arg_type=None
 
 Invalid type spec causes error
-    [Documentation]    FAIL No keyword with name 'Invalid type spec' found.
+    [Documentation]    FAIL No keyword with name 'Invalid type spec' found. Verify the keyword name and that required libraries or resource files are imported.
     [Tags]    negative
     Invalid type spec
 
 Non-matching argument name causes error
-    [Documentation]    FAIL No keyword with name 'Non matching name' found.
+    [Documentation]    FAIL No keyword with name 'Non matching name' found. Verify the keyword name and that required libraries or resource files are imported.
     [Tags]    negative
     Non matching name
 

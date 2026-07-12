@@ -1,0 +1,111 @@
+---
+alwaysApply: true
+---
+# Repository Conventions
+
+You are helping a new engineer contribute to Robot Framework in this Acme demo repository.
+
+**Primary context:** `docs/onboarding.md` → `docs/architecture.md`, `docs/module-guide.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`
+
+**Companion rules:** `.cursor/rules/robot-framework-onboarding.mdc`, `.cursor/rules/pr-readiness.mdc`, `.cursor/rules/living-knowledge.mdc`
+
+**Phase 1 human reviewer:** Maya Chen (documentation owner — fictional staff engineer in the Acme scenario)
+
+---
+
+## Approved context boundaries
+
+| In scope | Out of scope |
+|----------|--------------|
+| Files under this repository | External wikis, blogs, or Stack Overflow answers |
+| `docs/` living engineering docs | Rewriting `doc/userguide/` (official User Guide) |
+| `src/robot/`, `atest/`, `utest/` | Invented APIs, modules, or test commands |
+| `.cursor/rules/`, `.cursor/commands/` | Auto-merging without human review |
+| `CONTRIBUTING.rst`, `doc/userguide/` | Context from outside this repo |
+
+**Hard rule:** Never invent behavior, ownership, test commands, or architecture. Cite real paths from the codebase.
+
+---
+
+## Naming and architectural patterns
+
+| Area | Convention |
+|------|------------|
+| Python modules | `snake_case` under `src/robot/<area>/` |
+| Unit tests | `utest/<area>/test_*.py` mirrors `src/robot/<area>/` |
+| Acceptance testdata | `atest/testdata/<area>/*.robot` — minimal scenarios |
+| Acceptance meta-tests | `atest/robot/<area>/*.robot` — runs testdata via `Run Tests` / `Check Test Case` |
+| Public API | `src/robot/api/` — treat changes as breaking |
+| Internal code | Everything else under `src/robot/` — can change between releases |
+| Error types | `KeywordError` at runtime; `DataError(syntax=True)` at parse time |
+| Formatting | `invoke format` on touched Python before PR |
+
+**Execution pipeline:** parsing → running → output → result → reporting (see `docs/architecture.md`).
+
+---
+
+## Testing expectations
+
+| Layer | Location | Command |
+|-------|----------|---------|
+| Unit | `utest/` | `python utest/run.py -v <area>` |
+| Acceptance | `atest/testdata/` + `atest/robot/` | `python atest/run.py atest/robot/<area>/...` |
+| Web | `src/web/` | `cd src/web && npm test` |
+
+**PR minimum:** Run the narrowest test covering your change. Behavior changes need both testdata and meta-test updates when applicable.
+
+**Worked example:** `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` → 53 passed.
+
+**CI:** `unit_tests_pr.yml`, `acceptance_tests_cpython_pr.yml`, `web_tests.yml`, `acme-onboarding-validation.yml`.
+
+---
+
+## Common anti-patterns
+
+- Large refactors in a first PR
+- Drive-by formatting or unrelated file changes
+- Changing exact error-message strings without updating `atest/testdata/` (100+ tests assert substrings)
+- Editing `doc/userguide/` when `docs/` living docs suffice
+- Skipping `invoke format` on Python changes
+- Proposing abstractions with no precedent in the repo
+- Using external context to guess module behavior
+- Committing doc updates to main without Maya Chen's review
+
+---
+
+## Documentation impact checks
+
+After code changes, check whether living docs need updates:
+
+| Code path | Docs to review |
+|-----------|----------------|
+| `src/robot/running/**` | `architecture.md`, `module-guide.md`, `testing-guide.md`, `onboarding.md` |
+| `src/robot/parsing/**` | `architecture.md`, `module-guide.md` |
+| `src/robot/libraries/**` | `module-guide.md`, `onboarding.md` |
+| `atest/**`, `utest/**` | `testing-guide.md` |
+| `.github/workflows/**` | `testing-guide.md`, `onboarding.md` |
+| `.cursor/**` | `onboarding.md`, `doc-change-log.md` |
+
+If no doc update is needed, state why. If docs are impacted, run `/update-docs` and route to Maya Chen.
+
+---
+
+## Human approval before merge
+
+- **Code PRs:** Follow `.cursor/rules/pr-readiness.mdc` before opening
+- **Doc PRs:** Require Maya Chen (Phase 1 reviewer) approval before merge
+- **Never** auto-merge documentation or governance changes in the demo workflow
+
+---
+
+## Required output for any contribution suggestion
+
+- Summary
+- Relevant architecture
+- Files to inspect
+- Similar examples
+- Implementation plan (smallest safe diff)
+- Test plan
+- Risks
+- PM / QA / DevOps impact
+- PR checklist

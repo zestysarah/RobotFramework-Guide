@@ -19,7 +19,7 @@ Static and class methods when automatic keyword discovery is disabled
     Decorated class method is keyword
 
 Library decorator with arguments disables automatic keyword discovery by default
-    [Documentation]    FAIL No keyword with name 'Not keyword v2' found.
+    [Documentation]    FAIL No keyword with name 'Not keyword v2' found. Verify the keyword name and that required libraries or resource files are imported.
     Decorated method is keyword v.2
     Not keyword v2
 

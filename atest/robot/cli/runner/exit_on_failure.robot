@@ -64,7 +64,7 @@ Test teardown fails
     [Setup]    Run Tests
     ...    --ExitOnFail --variable TEST_TEARDOWN:NonExistingKeyword
     ...    misc/setups_and_teardowns.robot
-    Check Test Case    Test with setup and teardown    FAIL    Teardown failed:\nNo keyword with name 'NonExistingKeyword' found.
+    Check Test Case    Test with setup and teardown    FAIL    Teardown failed:\nNo keyword with name 'NonExistingKeyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Test Should Not Have Been Run    Test with failing setup
     Test Should Not Have Been Run    Test with failing teardown
     Test Should Not Have Been Run    Failing test with failing teardown

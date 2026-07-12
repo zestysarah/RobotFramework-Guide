@@ -10,7 +10,7 @@ IF failing
     IF    '1' == '1'   Fail    Inside IF
 
 IF erroring
-    [Documentation]    FAIL No keyword with name 'Oooops, I don't exist!' found.
+    [Documentation]    FAIL No keyword with name 'Oooops, I don't exist!' found. Verify the keyword name and that required libraries or resource files are imported.
     IF    '1' == '1'   Oooops, I don't exist!
 
 Not executed

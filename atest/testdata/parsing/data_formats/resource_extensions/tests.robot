@@ -57,5 +57,5 @@ Resource with '*.markdown' extension
     Should Be Equal    ${MARKDOWN}    resource.markdown
 
 Resource with invalid extension
-    [Documentation]    FAIL    No keyword with name 'Keyword in resource.invalid' found.
+    [Documentation]    FAIL    No keyword with name 'Keyword in resource.invalid' found. Verify the keyword name and that required libraries or resource files are imported.
     Keyword in resource.invalid

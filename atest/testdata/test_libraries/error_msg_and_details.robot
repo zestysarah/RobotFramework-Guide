@@ -71,7 +71,7 @@ Timeout Expires
     Sleep    1
 
 Non existing Keyword
-    [Documentation]    FAIL No keyword with name 'Non Existing Keyword' found.
+    [Documentation]    FAIL No keyword with name 'Non Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Non Existing Keyword
 
 Non Existing Scalar Variable

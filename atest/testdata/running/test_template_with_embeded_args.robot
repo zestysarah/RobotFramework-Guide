@@ -26,7 +26,7 @@ Some arguments can be hard-coded
     1 + 3
 
 Can have different arguments than definition
-    [Documentation]    FAIL No keyword with name 'The non-existing of 666 should be 42' found.
+    [Documentation]    FAIL No keyword with name 'The non-existing of 666 should be 42' found. Verify the keyword name and that required libraries or resource files are imported.
     [Template]    The ${meaning} of ${life} should be 42
     result    38 + 3 + 1
     non-existing    666

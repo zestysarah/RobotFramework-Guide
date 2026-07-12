@@ -48,7 +48,7 @@ Outside user keyword
     Fail    This is not executed
 
 With list variable containing escaped items
-    [Documentation]    FAIL No keyword with name 'c:\\temp' found.
+    [Documentation]    FAIL No keyword with name 'c:\\temp' found. Verify the keyword name and that required libraries or resource files are imported.
     ${ret} =    Run Keyword And Return With Variables    Create List    @{ESCAPING}
     Should Be Equal    ${ret}    ${ESCAPING}
     Run Keyword And Return With Variables    @{ESCAPING}
@@ -70,7 +70,7 @@ Run Keyword And Return If
     Should Be Equal    ${ret}    1 > 0
 
 Run Keyword And Return If can have non-existing keywords and variables if condition is not true
-    [Documentation]    FAIL No keyword with name 'Non-Existing Keyword When Condition Is True' found.
+    [Documentation]    FAIL No keyword with name 'Non-Existing Keyword When Condition Is True' found. Verify the keyword name and that required libraries or resource files are imported.
     Run Keyword And Return If With Non-Existing Keyword And Variables
 
 Run Keyword And Return If with list variable containing escaped items
@@ -99,7 +99,7 @@ Run Keyword And Return In Teardown When Keyword Fails
     ...
     ...    1) Expected error
     ...
-    ...    2) No keyword with name 'Non-Existing Keyword When Condition Is True' found.
+    ...    2) No keyword with name 'Non-Existing Keyword When Condition Is True' found. Verify the keyword name and that required libraries or resource files are imported.
     ...
     ...    3) Another expected error
     ...

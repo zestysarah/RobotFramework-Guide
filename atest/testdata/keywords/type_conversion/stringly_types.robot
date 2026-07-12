@@ -76,9 +76,9 @@ TypedDict items
     TypedDict items    {'simple': 42, 'params': [1, 2.0, '3'], 'union': 3.14}
 
 Invalid
-    [Documentation]    FAIL    No keyword with name 'Invalid' found.
+    [Documentation]    FAIL    No keyword with name 'Invalid' found. Verify the keyword name and that required libraries or resource files are imported.
     Invalid    whatever
 
 Bad parameters
-    [Documentation]    FAIL    No keyword with name 'Bad Params' found.
+    [Documentation]    FAIL    No keyword with name 'Bad Params' found. Verify the keyword name and that required libraries or resource files are imported.
     Bad Params    whatever

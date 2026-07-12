@@ -192,9 +192,9 @@ Tuple with invalid types
     ${42}    ${42}
 
 Union without types
-    [Documentation]    FAIL    No keyword with name 'Union without types' found.
+    [Documentation]    FAIL    No keyword with name 'Union without types' found. Verify the keyword name and that required libraries or resource files are imported.
     Union without types    whatever
 
 Empty tuple
-    [Documentation]    FAIL    No keyword with name 'Empty tuple' found.
+    [Documentation]    FAIL    No keyword with name 'Empty tuple' found. Verify the keyword name and that required libraries or resource files are imported.
     Empty tuple            ${666}

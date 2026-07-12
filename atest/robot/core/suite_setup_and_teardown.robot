@@ -43,7 +43,7 @@ Failing Suite Setup
 Erroring Suite Setup
     Run Tests    ${EMPTY}    core/erroring_suite_setup.robot
     Check Suite Status    ${SUITE}    FAIL
-    ...    Suite setup failed:\nNo keyword with name 'Non-Existing Keyword' found.\n\n${2 FAIL MSG}
+    ...    Suite setup failed:\nNo keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.\n\n${2 FAIL MSG}
     ...    Test 1    Test 2
     Should Be Equal    ${SUITE.setup.status}    FAIL
     VAR    ${td}    ${SUITE.teardown}
@@ -108,10 +108,10 @@ Failing Suite Teardown when using JSON and all tests pass
 Erroring Suite Teardown
     Run Tests    ${EMPTY}    core/erroring_suite_teardown.robot
     Check Suite Status    ${SUITE}    FAIL
-    ...    Suite teardown failed:\nNo keyword with name 'Non-Existing Keyword' found.\n\n${2 FAIL MSG}
+    ...    Suite teardown failed:\nNo keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.\n\n${2 FAIL MSG}
     ...    Test 1    Test 2
     Should Be Equal    ${SUITE.teardown.status}    FAIL
-    Output should contain teardown error    No keyword with name 'Non-Existing Keyword' found.
+    Output should contain teardown error    No keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
 
 Failing Suite Setup And Teardown
     Run Tests    ${EMPTY}     core/failing_suite_setup_and_teardown.robot

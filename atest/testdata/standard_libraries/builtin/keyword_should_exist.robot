@@ -38,7 +38,7 @@ BDD style keyword exists
     ${LOG} this keyword exists
 
 Keyword does not exist
-    [Documentation]  FAIL No keyword with name 'Non Existing' found.
+    [Documentation]  FAIL No keyword with name 'Non Existing' found. Verify the keyword name and that required libraries or resource files are imported.
     Non Existing
 
 Keyword does not exist with custom message
@@ -46,7 +46,7 @@ Keyword does not exist with custom message
     Non Existing  Custom message
 
 Recommendations not shown if keyword does not exist
-    [Documentation]  FAIL No keyword with name 'should be eQQual' found.
+    [Documentation]  FAIL No keyword with name 'should be eQQual' found. Verify the keyword name and that required libraries or resource files are imported.
     should be eQQual
 
 Duplicate keywords
@@ -69,7 +69,7 @@ Empty keyword name
     ${EMPTY}
 
 Non-string keyword name
-    [Documentation]  FAIL No keyword with name '666' found.
+    [Documentation]  FAIL No keyword with name '666' found. Verify the keyword name and that required libraries or resource files are imported.
     ${42}
     ${666}
 

@@ -216,17 +216,17 @@ Incompatible nested generics
     ...    error=Item '0' got value '(1, 'x')' (tuple) that cannot be converted to tuple[int, int]: Item '1' got value 'x' that cannot be converted to integer.
 
 Invalid list
-    [Documentation]    FAIL    No keyword with name 'Invalid List' found.
+    [Documentation]    FAIL    No keyword with name 'Invalid List' found. Verify the keyword name and that required libraries or resource files are imported.
     Invalid List    whatever
 
 Invalid tuple
-    [Documentation]    FAIL    No keyword with name 'Invalid Tuple' found.
+    [Documentation]    FAIL    No keyword with name 'Invalid Tuple' found. Verify the keyword name and that required libraries or resource files are imported.
     Invalid Tuple    whatever
 
 Invalid dict
-    [Documentation]    FAIL    No keyword with name 'Invalid Dict' found.
+    [Documentation]    FAIL    No keyword with name 'Invalid Dict' found. Verify the keyword name and that required libraries or resource files are imported.
     Invalid Dict    whatever
 
 Invalid set
-    [Documentation]    FAIL    No keyword with name 'Invalid Set' found.
+    [Documentation]    FAIL    No keyword with name 'Invalid Set' found. Verify the keyword name and that required libraries or resource files are imported.
     Invalid Set    whatever

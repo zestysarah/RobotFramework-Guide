@@ -104,7 +104,7 @@ Invalid END
     END    this    is    invalid
 
 IF with wrong case
-    [Documentation]    FAIL    No keyword with name 'if' found.
+    [Documentation]    FAIL    No keyword with name 'if' found. Verify the keyword name and that required libraries or resource files are imported.
     if    ${True}
         Fail    Should not be run
     END

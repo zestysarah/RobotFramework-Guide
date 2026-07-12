@@ -5,12 +5,12 @@ Suite Teardown    My TD
 *** Test Cases ***
 Test 1
     [Documentation]    FAIL Parent suite setup failed:
-    ...    No keyword with name 'Non-Existing Keyword' found.
+    ...    No keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Fail    This is not executed
 
 Test 2
     [Documentation]    FAIL Parent suite setup failed:
-    ...    No keyword with name 'Non-Existing Keyword' found.
+    ...    No keyword with name 'Non-Existing Keyword' found. Verify the keyword name and that required libraries or resource files are imported.
     Fail    This is not executed
 
 *** Keywords ***

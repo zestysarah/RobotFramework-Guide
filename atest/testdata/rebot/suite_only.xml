@@ -2,10 +2,10 @@
 <suite id="s1-s1" name="Dummy Lib Test" source="/home/peke/Devel/robotframework/atest/testdata/misc/dummy_lib_test.robot">
 <test id="s1-s1-t1" name="Dummy Test" line="5">
 <kw name="dummykw">
-<msg time="2023-12-18T15:29:23.567896" level="FAIL">No keyword with name 'dummykw' found.</msg>
-<status status="FAIL" start="2023-12-18T15:29:23.567865" elapsed="0.000068">No keyword with name 'dummykw' found.</status>
+<msg time="2023-12-18T15:29:23.567896" level="FAIL">No keyword with name 'dummykw' found. Verify the keyword name and that required libraries or resource files are imported.</msg>
+<status status="FAIL" start="2023-12-18T15:29:23.567865" elapsed="0.000068">No keyword with name 'dummykw' found. Verify the keyword name and that required libraries or resource files are imported.</status>
 </kw>
-<status status="FAIL" start="2023-12-18T15:29:23.567203" elapsed="0.000875">No keyword with name 'dummykw' found.</status>
+<status status="FAIL" start="2023-12-18T15:29:23.567203" elapsed="0.000875">No keyword with name 'dummykw' found. Verify the keyword name and that required libraries or resource files are imported.</status>
 </test>
 <status status="FAIL" start="2023-12-18T15:29:23.565834" elapsed="0.002550"/>
 </suite>
