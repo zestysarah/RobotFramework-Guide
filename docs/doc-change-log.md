@@ -26,19 +26,19 @@ Each entry:
 
 ## Entries
 
-### 2026-07-14 — CKF: sync living docs after first contribution (PR #5 · Part 2)
-- **Trigger PR:** #5 · Part 1 (Jordan Lee — readiness template + `namespace.py` import-hint story)
-- **Doc sync:** #5 · Part 2 (same PR — Continuous Knowledge Factory; pending Maya Chen)
+### 2026-07-14 — CKF: sync living docs after namespace.py import-hint (PR #6)
+- **Trigger PR:** #5 (Jordan Lee — first contribution / readiness template / `namespace.py` story)
+- **Doc PR:** #6 (pending Maya Chen approval)
 - **Changed files:** `docs/ckf-pr6-namespace-import-hint-review.md`, `docs/onboarding.md`, `docs/architecture.md`, `docs/doc-change-log.md`
 - **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
-- **Summary:** After Jordan’s first contribution, `/update-docs` closed the loop — CKF review package, onboarding handoff (template → factory → Maya Chen), and corrected the stale “23 testdata cases” note (~130 no-recommendation expectations per testing-guide).
+- **Summary:** Continuous Knowledge Factory follow-up — after Jordan’s first contribution, `/update-docs` refreshed onboarding, fixed the stale “23 testdata cases” note (~130 no-recommendation expectations), and filed this review package for Maya Chen.
 
 ### 2026-07-14 — PR readiness template for first contributors
 - **Trigger PR:** `/first-contribution` request
-- **Doc PR:** #5 · Part 1
+- **Doc PR:** #5
 - **Changed files:** `docs/pr-readiness-template.md`, `docs/onboarding.md`, `docs/doc-change-log.md`
-- **Code paths affected:** `src/robot/running/namespace.py` (worked example / readiness narrative)
+- **Code paths affected:** `src/robot/running/namespace.py` (worked-example narrative)
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
 - **Summary:** Filled first-contribution PR readiness template for Jordan Lee’s code ship (keyword-not-found import hint · full SDLC).
 
@@ -72,7 +72,7 @@ Each entry:
 - **Changed files:** `docs/architecture.md`, `docs/module-guide.md`, `docs/onboarding.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`
 - **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
-- **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated for no-recommendation cases across `atest/testdata/` (~130 expectations per `testing-guide.md`; keyword_recommendations suite remains 53/53). Corrected from an earlier “23 cases” note in Continuous Knowledge Factory beat on PR #5.
+- **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated for no-recommendation cases across `atest/testdata/` (~130 expectations per `testing-guide.md`; keyword_recommendations suite remains 53/53). Corrected from an earlier “23 cases” note in Continuous Knowledge Factory PR #6.
 
 ### 2026-07-09 — Initial living docs system
 - **Trigger PR:** N/A (bootstrap)

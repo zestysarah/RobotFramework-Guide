@@ -1,35 +1,9 @@
-# Continuous Knowledge Factory — Review Package (PR #5 · Part 2)
+# Continuous Knowledge Factory — Review Package (PR #6)
 
 **Status:** ⏸ Awaiting human approval — **do not merge without Maya Chen**  
 **Factory command:** `/update-docs`  
 **Submitted by:** Jordan Lee (new ACME engineer)  
-**Date:** 2026-07-14  
-**Parent story:** [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) — Part 1 = first contribution readiness template; **Part 2 = this factory package**
-
----
-
-## Two beats on one PR (demo narrative)
-
-| Beat | What to show | Artifact |
-|------|----------------|----------|
-| **1. First contribution** | New engineer ships code safely with a filled readiness gate | [`docs/pr-readiness-template.md`](pr-readiness-template.md) |
-| **2. Continuous Knowledge Factory** | Same engineer’s `namespace.py` change makes docs stale → `/update-docs` → Maya Chen | **This file** |
-
-```text
-Jordan — first ACME contribution
-        │
-        ├─► Part 1: PR readiness template (Pass) ── ships keyword import-hint story
-        │
-        └─► Part 2: /update-docs ── Continuous Knowledge Factory
-                    │
-                    ▼
-              Living docs updated for ACME
-                    │
-                    ▼
-              Maya Chen reviews before merge
-```
-
-> **Jordan:** “I made my first contribution with the readiness template. Because I changed `namespace.py`, onboarding would have gone stale — the Knowledge Factory is how ACME’s docs catch up. Maya Chen still has to approve.”
+**Date:** 2026-07-14
 
 ---
 
@@ -39,9 +13,27 @@ Jordan — first ACME contribution
 |-------|-------|
 | **Code change** | `src/robot/running/namespace.py` → `_raise_no_keyword_found()` |
 | **What shipped** | Additive import-hint suffix when there is no “Did you mean” match |
-| **First-contribution gate** | [`docs/pr-readiness-template.md`](pr-readiness-template.md) (PR #5 · Part 1) |
-| **This factory package** | PR #5 · Part 2 — living docs sync only |
+| **First contribution** | [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) — readiness template + SDLC gate |
+| **This doc PR** | **#6** — Continuous Knowledge Factory living-docs sync |
 | **Acceptance proof** | `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` → **53 passed** |
+
+```text
+Jordan’s first contribution (PR #5)
+        │
+        ▼
+namespace.py import-hint ships
+        │
+        ▼
+   /update-docs  ← Continuous Knowledge Factory
+        │
+        ▼
+ Living docs impact map (repository-conventions.mdc)
+        │
+        ▼
+ This package → Maya Chen → merge PR #6
+```
+
+> **Jordan:** “I finished my first contribution in PR #5 with the readiness template. Changing `namespace.py` would leave onboarding stale — PR #6 is the Knowledge Factory updating ACME’s docs. Maya Chen still has to approve.”
 
 ---
 
@@ -52,7 +44,7 @@ Jordan — first ACME contribution
 | Generic FAIL ends at `No keyword with name '…' found.` | Older mental model / docs that stop at the base string | Runtime now **appends** import-hint guidance when recommendations are empty |
 | “Message change = rewrite the base string” | Instinct when editing errors | Blast radius: 100+ atests assert the base substring — must stay **additive** (`docs/testing-guide.md`) |
 | Change-log said **23** testdata cases | `docs/doc-change-log.md` (2026-07-09 entry) | Out of date vs testing-guide (~**130** no-recommendation expectations) |
-| Worked example stopped at code/tests only | `docs/onboarding.md` | Missing **first contribution → `/update-docs` → Maya Chen** handoff |
+| Worked example stopped at code/tests only | `docs/onboarding.md` | Missing **PR #5 → `/update-docs` → PR #6 → Maya Chen** handoff |
 | Architecture “last reviewed” lag | `docs/architecture.md` | Must stay tied to current `_raise_no_keyword_found()` behavior |
 
 **Still accurate (VERIFY — no rewrite needed):**
@@ -66,12 +58,12 @@ Jordan — first ACME contribution
 
 | Changed file (code) | Impacted living docs | Action |
 |---------------------|----------------------|--------|
-| `src/robot/running/namespace.py` | `docs/architecture.md` | **UPDATE** — bump last-reviewed; cross-link factory package |
+| `src/robot/running/namespace.py` | `docs/architecture.md` | **UPDATE** — bump last-reviewed; link PR #6 package |
 | `src/robot/running/namespace.py` | `docs/module-guide.md` | **VERIFY / SKIP** — snippet already matches code |
 | `src/robot/running/namespace.py` | `docs/testing-guide.md` | **VERIFY / SKIP** — FAIL text + 53 passed already correct |
-| `src/robot/running/namespace.py` | `docs/onboarding.md` | **UPDATE** — worked example + CKF handoff after first contribution |
-| (factory process) | `docs/doc-change-log.md` | **UPDATE** — fix stale “23 cases”; log Part 1 + Part 2 |
-| (factory artifact) | `docs/ckf-pr6-namespace-import-hint-review.md` | **ADD** — this review package (Part 2 of PR #5) |
+| `src/robot/running/namespace.py` | `docs/onboarding.md` | **UPDATE** — CKF handoff after first contribution |
+| (factory process) | `docs/doc-change-log.md` | **UPDATE** — fix “23 cases”; add PR #5 → PR #6 entry |
+| (factory artifact) | `docs/ckf-pr6-namespace-import-hint-review.md` | **ADD** — this review package |
 
 **Official User Guide (`doc/userguide/`):** **NOTE** — optional later upstream PR; living `docs/` is enough this cycle.
 
@@ -81,8 +73,8 @@ Jordan — first ACME contribution
 
 | Role | Person | Why |
 |------|--------|-----|
-| **Phase 1 documentation owner** | **Maya Chen** | Required on living-doc updates — no auto-merge |
-| Code maintainer | PR #5 Part 1 / `namespace.py` worked example | Docs must not invent different message text |
+| **Phase 1 documentation owner** | **Maya Chen** | Required on every living-doc PR — no auto-merge |
+| Code maintainer | PR #5 / `namespace.py` | Docs must not invent different message text |
 | QA (consult) | Keyword messaging suite | Confirm **53 passed** + additive-suffix blast-radius rule |
 | DevOps (consult) | CI path filters | Expect `acme-onboarding-validation.yml` on `docs/**` |
 
@@ -91,24 +83,25 @@ Jordan — first ACME contribution
 ## Documentation update summary (PR-ready)
 
 ### Trigger
-- Branch: `docs/pr-readiness-template`
-- GitHub: [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) (Part 1 template + Part 2 factory)
+- Branch: `docs/ckf-continuous-knowledge-factory`
+- Trigger PR: **#5** (Jordan’s first contribution)
+- Doc PR: **#6** (this package)
 - Code paths: `src/robot/running/namespace.py`, keyword_recommendations atest
 
 ### Changes (plain language)
-- Jordan’s first contribution used the readiness template (Part 1).
-- His `namespace.py` import-hint made “error ends at the base sentence” stale.
-- Part 2 is the Continuous Knowledge Factory closing that loop for ACME docs.
-- **Maya Chen** must approve before living docs merge.
+- Jordan’s first contribution (PR #5) changed runtime keyword-not-found messaging.
+- That made “error ends at the base sentence” knowledge stale.
+- PR #6 is the Continuous Knowledge Factory closing the loop for ACME living docs.
+- **Maya Chen** must approve before merge.
 
 ### Reviewer
 **Maya Chen** (Phase 1 human reviewer)
 
 ### Human approval
-**Required:** Yes — do not merge docs without Maya Chen’s approval
+**Required:** Yes — do not commit or merge without Maya Chen’s approval
 
 ### Checklist
-- [x] First-contribution template (Part 1) linked
+- [x] Linked from first contribution (PR #5)
 - [x] Onboarding CKF handoff drafted
 - [x] Test commands verified (`53 passed` / import-hint text)
 - [x] No duplication of `doc/userguide/`
@@ -132,6 +125,6 @@ No keyword with name '<name>' found. Verify the keyword name and that required l
 
 ## Ask
 
-**Maya Chen — approve Part 2 (Continuous Knowledge Factory) of PR #5 so ACME living docs can ship with Jordan’s first contribution story?**
+**Maya Chen — approve Continuous Knowledge Factory PR #6 so ACME living docs can ship after Jordan’s first contribution?**
 
-Related: [`pr-readiness-template.md`](pr-readiness-template.md) · `/update-docs` · `@living-knowledge`
+Related: [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) · [`pr-readiness-template.md`](pr-readiness-template.md) · `/update-docs` · `@living-knowledge`

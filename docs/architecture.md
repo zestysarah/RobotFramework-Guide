@@ -5,7 +5,7 @@
 **Complements:** [`doc/userguide/`](../doc/userguide/) (user-facing) and [`doc/api/`](../doc/api/) (Sphinx API reference).
 
 **Owner:** Maya Chen (Phase 1 reviewer) · **Last reviewed:** 2026-07-14  
-*(Re-reviewed after Jordan Lee’s `namespace.py` import-hint ship — Continuous Knowledge Factory beat on PR #5.)*
+*(Re-reviewed after Jordan Lee’s `namespace.py` import-hint ship — Continuous Knowledge Factory PR #6.)*
 
 ---
 
@@ -75,7 +75,7 @@ Test step → Namespace.get_runner(name)
 - `src/robot/errors.py` — `KeywordError` vs `DataError`
 
 **Demo reference:** See [onboarding worked example](onboarding.md#worked-example-keyword-not-found-messaging).  
-**Knowledge Factory follow-up:** [CKF package (PR #5 · Part 2)](ckf-pr6-namespace-import-hint-review.md) — triggered after Jordan’s first contribution / `namespace.py`.
+**Knowledge Factory follow-up:** [CKF PR #6 review package](ckf-pr6-namespace-import-hint-review.md) (triggered by PR #5 / `namespace.py`).
 
 ---
 
