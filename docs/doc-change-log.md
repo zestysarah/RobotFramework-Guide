@@ -26,6 +26,14 @@ Each entry:
 
 ## Entries
 
+### 2026-07-14 — PR readiness template for first contributors
+- **Trigger PR:** `/first-contribution` request (docs-only)
+- **Doc PR:** #5
+- **Changed files:** `docs/pr-readiness-template.md`, `docs/onboarding.md`, `docs/doc-change-log.md`
+- **Code paths affected:** (none)
+- **Reviewer:** Maya Chen (Phase 1 human reviewer)
+- **Summary:** Reworked the PR readiness template as Jordan Lee’s filled first **code ship** through the full SDLC (intake → running-phase `namespace.py` import hint → atest → CI → Maya Chen docs), with a blank reuse section for the next contributor.
+
 ### 2026-07-12 — Pre-flight checklist command fixes
 - **Trigger PR:** `demo/acme-continuous-knowledge-factory`
 - **Doc PR:** (pending)
