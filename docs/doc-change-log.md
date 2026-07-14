@@ -28,7 +28,7 @@ Each entry:
 
 ### 2026-07-14 — PR readiness template for first contributors
 - **Trigger PR:** `/first-contribution` request (docs-only)
-- **Doc PR:** (pending)
+- **Doc PR:** #5
 - **Changed files:** `docs/pr-readiness-template.md`, `docs/onboarding.md`, `docs/doc-change-log.md`
 - **Code paths affected:** (none)
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
