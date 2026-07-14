@@ -32,7 +32,7 @@ Each entry:
 - **Changed files:** `docs/pr-readiness-template.md`, `docs/onboarding.md`, `docs/doc-change-log.md`
 - **Code paths affected:** (none)
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
-- **Summary:** Added a fillable, demo-ready PR readiness checklist grounded in real paths, test commands, and CI workflows; linked from onboarding Pre-PR and Cursor setup.
+- **Summary:** Added a demo-ready PR readiness checklist written as a filled first-contributor example (Jordan Lee, docs-only Pass) with a blank reuse section; linked from onboarding.
 
 ### 2026-07-12 — Pre-flight checklist command fixes
 - **Trigger PR:** `demo/acme-continuous-knowledge-factory`
