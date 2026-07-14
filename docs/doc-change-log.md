@@ -26,6 +26,14 @@ Each entry:
 
 ## Entries
 
+### 2026-07-14 — PR readiness template for first contributors
+- **Trigger PR:** `/first-contribution` request (docs-only)
+- **Doc PR:** (pending)
+- **Changed files:** `docs/pr-readiness-template.md`, `docs/onboarding.md`, `docs/doc-change-log.md`
+- **Code paths affected:** (none)
+- **Reviewer:** Maya Chen (Phase 1 human reviewer)
+- **Summary:** Added a fillable, demo-ready PR readiness checklist grounded in real paths, test commands, and CI workflows; linked from onboarding Pre-PR and Cursor setup.
+
 ### 2026-07-12 — Pre-flight checklist command fixes
 - **Trigger PR:** `demo/acme-continuous-knowledge-factory`
 - **Doc PR:** (pending)

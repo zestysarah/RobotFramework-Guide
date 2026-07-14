@@ -96,12 +96,15 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 
 ## Pre-PR checklist
 
+Use the full fillable form: **[PR readiness template](pr-readiness-template.md)** (maps to `.cursor/rules/pr-readiness.mdc`).
+
 - [ ] Scope is minimal — no drive-by refactors
 - [ ] `invoke format` on touched Python files
 - [ ] Unit tests pass: `python utest/run.py -v <area>`
 - [ ] Acceptance tests pass for affected area
 - [ ] PR links issue; includes before/after for user-visible changes
 - [ ] If code changed public behavior → run `/update-docs` and open doc PR for Maya Chen review
+- [ ] PR readiness template filled — status **Pass** before requesting review
 
 ---
 
@@ -111,9 +114,10 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 |----------|-------------|
 | `/onboarding` command | Day 0–3 — guided path from clone to first PR |
 | `/first-contribution` command | When planning a specific change — PR-ready plan |
+| [PR readiness template](pr-readiness-template.md) | Before opening PR — fillable Pass / Needs Work gate |
 | `repository-conventions.mdc` | Always — repository conventions and guardrails |
 | `robot-framework-onboarding.mdc` | Always — guides safe contributions |
-| `pr-readiness.mdc` | Before opening PR |
+| `pr-readiness.mdc` | Before opening PR — agent review criteria |
 | `living-knowledge.mdc` | When updating engineering docs |
 | `/update-docs` command | After code merge or alongside code PR |
 | [Acme demo script](acme-demo-script.md) | Live technical screen — presenter walkthrough |
@@ -135,5 +139,6 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 - [Architecture](architecture.md)
 - [Module guide](module-guide.md)
 - [Testing guide](testing-guide.md)
+- [PR readiness template](pr-readiness-template.md)
 - [Documentation change log](doc-change-log.md)
 - [Acme demo script](acme-demo-script.md) — live screen walkthrough
