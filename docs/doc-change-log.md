@@ -26,6 +26,14 @@ Each entry:
 
 ## Entries
 
+### 2026-07-14 — CKF: sync living docs after namespace.py import-hint (PR #6)
+- **Trigger PR:** #5 (Jordan Lee — first code ship / `src/robot/running/namespace.py`)
+- **Doc PR:** #6 (pending Maya Chen approval)
+- **Changed files:** `docs/ckf-pr6-namespace-import-hint-review.md`, `docs/onboarding.md`, `docs/architecture.md`, `docs/doc-change-log.md`
+- **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
+- **Reviewer:** Maya Chen (Phase 1 human reviewer)
+- **Summary:** Continuous Knowledge Factory follow-up — Jordan’s import-hint made “error ends at the base sentence” stale; added CKF review package, onboarding handoff (PR #5 → `/update-docs` → PR #6), and corrected the old “23 testdata cases” note to match testing-guide blast radius (~130 no-recommendation expectations).
+
 ### 2026-07-14 — PR readiness template for first contributors
 - **Trigger PR:** `/first-contribution` request (docs-only)
 - **Doc PR:** #5
@@ -64,7 +72,7 @@ Each entry:
 - **Changed files:** `docs/architecture.md`, `docs/module-guide.md`, `docs/onboarding.md`, `docs/testing-guide.md`, `docs/doc-change-log.md`
 - **Code paths affected:** `src/robot/running/namespace.py`, `atest/testdata/keywords/keyword_recommendations.robot`
 - **Reviewer:** Maya Chen (Phase 1 human reviewer)
-- **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated in 23 testdata cases.
+- **Summary:** Documented that generic keyword-not-found errors (no "Did you mean" match) now append import-hint guidance; acceptance expectations updated for no-recommendation cases across `atest/testdata/` (~130 expectations per `testing-guide.md`; keyword_recommendations suite remains 53/53). Corrected from an earlier “23 cases” note in Continuous Knowledge Factory PR #6.
 
 ### 2026-07-09 — Initial living docs system
 - **Trigger PR:** N/A (bootstrap)
