@@ -96,7 +96,7 @@ Before opening a PR, run the **PR Readiness Review** (see `.cursor/rules/pr-read
 
 ## Pre-PR checklist
 
-Use the full form: **[PR readiness template](pr-readiness-template.md)** — includes a **filled first-contributor example** (Pass) plus a blank reuse section. Maps to `.cursor/rules/pr-readiness.mdc`.
+Use the full form: **[PR readiness template](pr-readiness-template.md)** — filled **first code ship** example (Jordan Lee · keyword-not-found import hint · whole SDLC) plus a blank reuse section. Maps to `.cursor/rules/pr-readiness.mdc`.
 
 - [ ] Scope is minimal — no drive-by refactors
 - [ ] `invoke format` on touched Python files
@@ -114,7 +114,7 @@ Use the full form: **[PR readiness template](pr-readiness-template.md)** — inc
 |----------|-------------|
 | `/onboarding` command | Day 0–3 — guided path from clone to first PR |
 | `/first-contribution` command | When planning a specific change — PR-ready plan |
-| [PR readiness template](pr-readiness-template.md) | Before opening PR — filled first-contributor example + reusable gate |
+| [PR readiness template](pr-readiness-template.md) | Before opening PR — filled first **code ship** SDLC example + reusable gate |
 | `repository-conventions.mdc` | Always — repository conventions and guardrails |
 | `robot-framework-onboarding.mdc` | Always — guides safe contributions |
 | `pr-readiness.mdc` | Before opening PR — agent review criteria |

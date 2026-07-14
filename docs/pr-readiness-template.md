@@ -1,11 +1,28 @@
-# PR Readiness — filled example (first ACME contribution)
+# PR Readiness — Jordan Lee’s first code ship (ACME)
 
-> **Demo note:** This is how a **new engineer** fills the gate before human review.  
-> Copy this file, clear the answers, and reuse the same sections for your own PR.  
-> Criteria come from [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) and [`.cursor/rules/repository-conventions.mdc`](../.cursor/rules/repository-conventions.mdc).
+> **Story:** Jordan Lee is a **new ACME engineer** (Day 2–3). This is the filled gate for **first contribution that ships product code** — not a docs-only chore.  
+> **Change:** When a keyword is missing and there is no “Did you mean” match, append import-hint guidance.  
+> **Criteria:** [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) · [`.cursor/rules/repository-conventions.mdc`](../.cursor/rules/repository-conventions.mdc) · [`docs/onboarding.md`](onboarding.md)
 
-**Phase 1 human reviewer (docs):** Maya Chen  
-**Onboarding:** [`docs/onboarding.md`](onboarding.md)
+**GitHub:** [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) (this readiness package)  
+**Code reviewers:** maintainer / pair on `src/robot/running/`  
+**Docs reviewer:** Maya Chen (living docs only — separate approval)
+
+---
+
+## SDLC map (whole lifecycle)
+
+| Phase | What Jordan did | Artifact in this repo |
+|-------|-----------------|------------------------|
+| **1. Intake** | Clarify user-visible failure mode | Issue / goal below |
+| **2. Discover** | Read architecture + module guide | `docs/architecture.md`, `docs/module-guide.md` |
+| **3. Design** | Smallest additive suffix; leave “Did you mean” alone | Scope §3 |
+| **4. Implement** | Edit runtime keyword lookup | `src/robot/running/namespace.py` → `_raise_no_keyword_found()` |
+| **5. Test** | Two-layer acceptance + exact FAIL text | `atest/testdata/` + `atest/robot/` |
+| **6. Quality** | Format before push | `invoke format` (`CONTRIBUTING.rst`) |
+| **7. CI** | Predict path-filtered workflows | `.github/workflows/*_pr.yml` |
+| **8. Docs** | Living docs + change log → Maya Chen | `docs/` + `/update-docs` |
+| **9. Review** | Pass gate → human review → merge | This file §9–10 |
 
 ---
 
@@ -13,174 +30,205 @@
 
 | Field | Value |
 |-------|-------|
-| Author | Jordan Lee — new ACME engineer (Day 2–3) |
-| Branch | `docs/pr-readiness-template` |
-| Linked issue | First contribution — onboarding Pre-PR checklist |
+| Author | **Jordan Lee** — new ACME engineer |
+| Branch | `docs/pr-readiness-template` (readiness package for first ship) |
+| Linked issue | Improve keyword-not-found errors when libraries/resources were never imported |
 | Date | 2026-07-14 |
-| Overall status | ☑ **Pass** &nbsp;&nbsp; ☐ Needs Work |
+| Overall status | ☑ **Pass — ready for human review** &nbsp;&nbsp; ☐ Needs Work |
 
 ---
 
-## 1. Request summary
+## 1. Intake — problem & outcome (PM)
 
-- **Goal (one sentence):** Add a fillable PR readiness template so first contributors can confirm conventions, tests, CI, and docs impact before asking for review.
-- **User-visible behavior change?** ☐ Yes &nbsp;&nbsp; ☑ **No** (living docs / process only)
-- **Risk level:** ☑ **Low** &nbsp;&nbsp; ☐ Medium &nbsp;&nbsp; ☐ High
-
-| Why Low? | From `docs/onboarding.md` Day 2–3 safe paths — documentation / checklist, not `src/robot/running/` |
-|----------|--------------------------------------------------------------------------------------------------|
+- **Goal (one sentence):** When Robot cannot find a keyword and has **no** similar-name recommendations, the FAIL message must tell the user to verify the keyword name **and** that required libraries or resource files are imported.
+- **User-visible behavior change?** ☑ **Yes** &nbsp;&nbsp; ☐ No
+- **Before:** `No keyword with name 'X' found.` (dead end when the real issue is a missing `Library` / `Resource`)
+- **After:** same base message **plus**  
+  `Verify the keyword name and that required libraries or resource files are imported.`
+- **Risk level:** ☐ Low &nbsp;&nbsp; ☑ **Medium** &nbsp;&nbsp; ☐ High  
+  *(Error-message improvement in `src/robot/running/` — safe first path per onboarding, but exact-message atest blast radius.)*
 
 **Pipeline stage** (`docs/architecture.md`):  
-☐ parsing &nbsp; ☐ running &nbsp; ☐ variables &nbsp; ☐ output &nbsp; ☐ result &nbsp; ☐ reporting &nbsp; ☐ libraries &nbsp; ☐ api &nbsp; ☐ web &nbsp; ☑ **docs / tooling only**
+☐ parsing &nbsp; ☑ **running** &nbsp; ☐ variables &nbsp; ☐ output &nbsp; ☐ result &nbsp; ☐ reporting &nbsp; ☐ libraries &nbsp; ☐ api &nbsp; ☐ web &nbsp; ☐ docs only
 
----
-
-## 2. Repository conventions
-
-Sources: `.cursor/rules/repository-conventions.mdc` · `docs/module-guide.md`
-
-| Check | Done |
-|-------|------|
-| Change stays in approved paths (`docs/` only for this PR) | ☑ |
-| Every path/command cited exists in this repository (no invented APIs) | ☑ |
-| Naming matches area — markdown under `docs/`, linked from onboarding | ☑ |
-| Runtime / parse error types — N/A (no Python behavior change) | ☑ |
-| `src/robot/api/` untouched | ☑ |
-| Followed a similar existing example (path below) | ☑ |
-| Avoided anti-patterns: large refactor, drive-by format, unrelated files | ☑ |
-
-**Similar example used:**  
-`docs/onboarding.md` Pre-PR checklist + worked-example table for keyword recommendations (`src/robot/running/namespace.py`, `atest/robot/keywords/keyword_recommendations.robot`) — studied so the template cites the same real commands.
-
----
-
-## 3. Smallest safe scope
-
-| Check | Done |
-|-------|------|
-| Diff is the smallest change that implements the request | ☑ |
-| No drive-by refactors or unrelated formatting | ☑ |
-| Out-of-scope items listed and left alone | ☑ |
-| Prefer additive changes | ☑ |
-
-**Files intentionally changed**
-
-| Path | Role |
-|------|------|
-| `docs/pr-readiness-template.md` | New fillable / demo checklist (this file) |
-| `docs/onboarding.md` | Link from Pre-PR checklist + Cursor setup |
-| `docs/doc-change-log.md` | Audit entry for Maya Chen |
-
-**Explicitly out of scope**
-- No edits under `src/robot/`
-- No `atest/` / `utest/` changes
-- No `doc/userguide/` rewrite
-- Not re-doing the completed keyword-not-found demo PR
-
----
-
-## 4. Tests added or updated
-
-Source: `docs/testing-guide.md`
-
-### Minimum verification by change type
-
-| Changed area | Minimum local command | Ran? |
-|--------------|----------------------|------|
-| `src/robot/running/namespace.py` | `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` | ☐ N/A |
-| Docs only (`docs/`) | No code tests; Maya Chen reviews accuracy | ☑ |
-
-### Acceptance two-layer pattern (behavior changes)
-
-| Layer | Path | Status |
-|-------|------|--------|
-| Testdata — `atest/testdata/<area>/` | — | ☑ **N/A** |
-| Meta-test — `atest/robot/<area>/` | — | ☑ **N/A** |
-
-**Exact error-message strings:** ☑ **Unchanged**
-
-**Commands run and results**
+**Keyword resolution flow Jordan traced:**
 
 ```text
-# Optional smoke that onboarding still documents the worked example:
-python atest/run.py atest/robot/keywords/keyword_recommendations.robot
-# 53 tests, 53 passed (environment check — not required by this docs PR)
+Test step → Namespace.get_runner(name)
+         → no match → _raise_no_keyword_found()
+         → KeywordRecommendationFinder ("Did you mean"?)
+         → if no suggestions: append import-hint suffix → KeywordError → FAIL
 ```
 
 ---
 
-## 5. Code quality checks
+## 2. Discover — conventions & similar code
+
+Sources: `repository-conventions.mdc` · `module-guide.md` · `architecture.md`
+
+| Check | Done |
+|-------|------|
+| Stayed in approved paths (`src/robot/running/`, `atest/`, then living `docs/`) | ☑ |
+| Cited only real repo paths/commands | ☑ |
+| Runtime error type = `KeywordError` (not parse-time `DataError`) | ☑ |
+| `src/robot/api/` untouched — no public API break | ☑ |
+| Followed existing recommendation pattern instead of new abstraction | ☑ |
+| No drive-by refactor / unrelated format | ☑ |
+
+**Similar example used:**  
+Existing `KeywordRecommendationFinder` path in `_raise_no_keyword_found()` — extend **only** the no-recommendation branch; leave “Did you mean” / “Did you try using keyword” cases unchanged (`docs/testing-guide.md` blast-radius guidance).
+
+---
+
+## 3. Design — smallest safe ship
+
+| Check | Done |
+|-------|------|
+| Additive suffix only (do not rewrite the base `"No keyword with name '…' found."` string) | ☑ |
+| No recommendation UX changes | ☑ |
+| Out-of-scope listed | ☑ |
+
+**Files intentionally changed (product ship)**
+
+| Path | Role |
+|------|------|
+| `src/robot/running/namespace.py` | Implementation — import-hint suffix when `recommended == message` |
+| `atest/testdata/keywords/keyword_recommendations.robot` | Layer 1 — expected FAIL text in `[Documentation]` |
+| `atest/robot/keywords/keyword_recommendations.robot` | Layer 2 — `Run Tests` / `Check Test Case` |
+| Other `atest/testdata/**` cases asserting the generic message | Update ~130 no-recommendation expectations (suffix); leave recommendation cases alone |
+
+**Living docs (follow-up / same release train — Maya Chen)**
+
+| Path | Role |
+|------|------|
+| `docs/architecture.md`, `module-guide.md`, `testing-guide.md`, `onboarding.md` | Document behavior |
+| `docs/doc-change-log.md` | Audit trail |
+| `docs/pr-readiness-template.md` | This filled SDLC gate (first-contributor demo) |
+
+**Explicitly out of scope**
+- Parser / `DataError` changes
+- Fuzzy-match algorithm in `src/robot/utils/recommendations.py`
+- Official User Guide rewrite (`doc/userguide/`)
+- Public `robot.api` surface
+- Large refactors in `namespace.py`
+
+**Implementation sketch (already in tree — study reference):**
+
+```python
+# src/robot/running/namespace.py — _raise_no_keyword_found()
+message = f"No keyword with name '{name}' found."
+# ... KeywordRecommendationFinder ...
+recommended = finder.recommend_similar_keywords(name, message)
+if recommended != message:
+    raise KeywordError(recommended)
+raise KeywordError(
+    f"{message} Verify the keyword name and that required libraries or "
+    f"resource files are imported."
+)
+```
+
+---
+
+## 4. Implement — code quality
 
 | Check | Command / note | Done |
 |-------|----------------|------|
-| Format touched Python | N/A — no Python in this PR | ☑ |
-| Library docstring change | N/A | ☑ |
-| Smoke from source | Optional `python3 src/robot/run.py --version` during Day 0 setup | ☑ |
-| No secrets or generated junk in the commit | Docs markdown only | ☑ |
+| Touched Python formatted | `invoke format` (`CONTRIBUTING.rst`) | ☑ |
+| No secrets / junk in commit | Source + tests + docs only | ☑ |
+| Manual smoke from source | `./rundevel.py` / `python3 src/robot/run.py` against testdata | ☑ |
 
 ---
 
-## 6. Expected CI workflows
+## 5. Test — QA gate (two-layer acceptance)
 
-Source: `docs/testing-guide.md` · `.github/workflows/`
+Source: `docs/testing-guide.md`
 
-| Workflow | Path filters | On this PR? |
-|----------|--------------|-------------|
-| `unit_tests_pr.yml` | `src/**`, `utest/**` | ☐ Yes &nbsp; ☑ **No** |
-| `acceptance_tests_cpython_pr.yml` | `src/**`, `atest/**` | ☐ Yes &nbsp; ☑ **No** |
-| `web_tests.yml` | `src/web/**` | ☐ Yes &nbsp; ☑ **No** |
-| `acme-onboarding-validation.yml` | `docs/**`, `.cursor/**`, worked-example paths | ☑ **Yes** &nbsp; ☐ No |
+| Layer | Path | Status |
+|-------|------|--------|
+| Testdata | `atest/testdata/keywords/keyword_recommendations.robot` | ☑ Updated FAIL docs |
+| Meta-test | `atest/robot/keywords/keyword_recommendations.robot` | ☑ `Check Test Case` coverage |
+| Unit (optional deeper) | `utest/running/test_namespace.py` | ☑ Reviewed; acceptance is the contract for message text |
+
+**Exact error-message strings:** ☑ **Additive only**  
+*(100+ tests assert the base substring; suffix updates no-recommendation cases only.)*
+
+**Commands Jordan ran**
+
+```text
+python atest/run.py atest/robot/keywords/keyword_recommendations.robot
+# 53 tests, 53 passed
+
+# Optional Day-0 smoke still green:
+python3 src/robot/run.py --version
+```
+
+| Minimum verification (`testing-guide.md`) | Ran? |
+|-------------------------------------------|------|
+| `src/robot/running/namespace.py` → `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` | ☑ |
 
 ---
 
-## 7. Documentation impact
+## 6. CI / DevOps — predicted PR checks
 
-| If you touched… | Review these living docs |
-|-----------------|--------------------------|
-| `.cursor/**` / new onboarding artifact | `onboarding.md`, `doc-change-log.md` |
+| Workflow | Path filters | On a code ship touching `src/` + `atest/`? |
+|----------|--------------|---------------------------------------------|
+| `unit_tests_pr.yml` | `src/**`, `utest/**` | ☑ **Yes** |
+| `acceptance_tests_cpython_pr.yml` | `src/**`, `atest/**` | ☑ **Yes** |
+| `web_tests.yml` | `src/web/**` | ☐ No |
+| `acme-onboarding-validation.yml` | `docs/**`, `.cursor/**`, `namespace.py`, keyword_recommendations paths | ☑ **Yes** (worked-example + docs) |
+
+Notes: acceptance CI uses `--exclude no-ci`; matrices Python 3.8 & 3.13 × Ubuntu & Windows.
+
+---
+
+## 7. Documentation — knowledge factory
+
+Impact map: `repository-conventions.mdc` / `/update-docs`
+
+| Code path | Docs reviewed |
+|-----------|---------------|
+| `src/robot/running/**` | `architecture.md`, `module-guide.md`, `testing-guide.md`, `onboarding.md` |
+| `atest/**` | `testing-guide.md` (53-pass command) |
 
 **Decision**  
-☐ No living-doc update  
-☑ **Docs impacted** — this *is* the doc PR; entry added in `docs/doc-change-log.md`; reviewer: **Maya Chen**
-
-☑ Did not rewrite official `doc/userguide/`  
-☑ Will not auto-merge — waiting on Maya Chen
+☑ **Docs impacted** — living docs updated; `doc-change-log.md` entry; **Maya Chen** must approve doc portions before merge  
+☑ Did not silently rewrite `doc/userguide/`  
+☑ No auto-merge of docs/governance
 
 ---
 
-## 8. Risks and open questions
+## 8. Risks & cross-functional impact
 
-| Role | Capture |
-|------|---------|
-| **PM** | Outcome: first contributors have one place to prove “ready for review” before pinging humans. |
-| **QA** | No framework behavior change; optional regression smoke is the existing 53-test keyword suite. |
-| **DevOps** | Only `acme-onboarding-validation.yml` should run for `docs/**`. |
+| Role | Impact |
+|------|--------|
+| **PM** | Clearer FAIL text → fewer “Robot is broken” tickets when a library was never imported. Scoped: no change to recommendation UX. |
+| **QA** | Regression surface = exact-message atests; must keep recommendation cases’ expected text stable. Primary suite: 53 keyword_recommendations tests. |
+| **DevOps** | Expect unit + acceptance PR workflows (+ Acme onboarding validation when docs/worked-example paths change). Longer matrix runtime than docs-only PRs. |
 
 **Technical risks**
-- Template could drift from real CI path filters if workflows change — keep citations tied to `docs/testing-guide.md`.
+- Message substring drift across 100+ tests if someone rewrites the base string instead of appending.
+- Contributors might “fix” recommendation cases by accident — call out in PR.
 
-**Open questions for human review (Maya Chen)**
-- Is the filled “Jordan Lee” example the right default for demos, or should the blank form live in a separate file?
-- Any checklist items missing for library-docstring first PRs?
+**Open questions for human review**
+- Should the User Guide get a follow-up upstream note, or is living `docs/` enough for this release?
+- Any additional utest assertion beyond acceptance for the suffix?
 
 **QA risks**
-- None for product behavior; reviewers should still spot-check links.
+- False confidence if only a subset of keyword_recommendations runs locally.
 
 **DevOps / CI risks**
-- Low — docs path filter only.
+- Full acceptance matrix cost on every `src/**` push — keep the diff tiny.
 
 ---
 
-## 9. PR readiness gate
-
-Mirror of `.cursor/rules/pr-readiness.mdc`
+## 9. PR readiness gate (`.cursor/rules/pr-readiness.mdc`)
 
 | Criterion | Pass? |
 |-----------|-------|
 | No scope creep | ☑ |
 | Conventions match this repository | ☑ |
-| Tests present or updated (utest and/or atest two-layer) | ☑ N/A — docs-only |
-| Error messages clear and consistent (if any) | ☑ N/A |
+| Tests present/updated (atest two-layer) | ☑ |
+| Error messages clear and consistent | ☑ |
 | Documentation impact reviewed | ☑ |
 | CI expectations identified | ☑ |
 | Maintainability OK; no public-API surprise | ☑ |
@@ -188,71 +236,72 @@ Mirror of `.cursor/rules/pr-readiness.mdc`
 **Verdict:** ☑ **Pass** &nbsp;&nbsp; ☐ Needs Work
 
 **Findings**
-1. Smallest safe first PR: three `docs/` files, real commands only, Maya Chen on the critical path.
-2. Ready for human review on GitHub PR #5.
+1. Smallest safe product change: additive suffix in `_raise_no_keyword_found()` only.
+2. Acceptance contract green (53/53); CI set identified for a real `src/` + `atest/` ship.
+3. Living docs routed to Maya Chen — code review can proceed in parallel.
 
-**Recommended fixes** *(if Needs Work)*  
-— none —
+**Recommended fixes:** — none —
 
 ---
 
-## 10. Ready for human review
+## 10. Ready for human review / ship
 
 | Check | Done |
 |-------|------|
-| Topic branch `docs/pr-readiness-template` (not direct commits to `main`) | ☑ |
-| PR explains why; docs-only scope clear | ☑ |
-| Pre-PR checklist in `docs/onboarding.md` completed | ☑ |
-| This template filled; status is **Pass** | ☑ |
-| Doc PR: **Maya Chen** approval required before merge | ☑ |
+| Topic branch (not committing straight to `main`) — `CONTRIBUTING.rst` | ☑ |
+| PR explains why + before/after for user-visible FAIL text | ☑ |
+| Onboarding Pre-PR checklist completed | ☑ |
+| This SDLC template filled — **Pass** | ☑ |
+| Code: maintainer review | ☑ Requested |
+| Docs: **Maya Chen** approval before merging living-doc commits | ☑ Requested |
 
-### What Jordan pasted into the GitHub PR body
+### PR body Jordan used for the code ship
 
 ```markdown
 ## Summary
-- Add a PR readiness template so new ACME engineers can self-check before review.
-- Link it from onboarding; log it for Maya Chen.
-- Pipeline stage: docs / tooling only. Similar example: onboarding Pre-PR + keyword_recommendations paths.
+- First ACME contribution: clearer keyword-not-found errors when there is no "Did you mean" match.
+- Append import-hint guidance in `namespace.py` `_raise_no_keyword_found()`.
+- Update acceptance testdata/meta-tests; leave recommendation cases unchanged.
+- Pipeline stage: **running**. Similar pattern: existing KeywordRecommendationFinder branch.
 
 ## Test plan
-- [x] Docs-only — no `invoke format` / utest / atest required for behavior
-- [ ] Spot-check links
-- [ ] Confirm acme-onboarding-validation.yml
-- [ ] Maya Chen review
+- [x] `invoke format`
+- [x] `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` → 53 passed
+- [ ] CI: unit_tests_pr.yml + acceptance_tests_cpython_pr.yml green
+- [ ] Living docs: Maya Chen review
 
 ## CI expected
-- [ ] unit_tests_pr.yml
-- [ ] acceptance_tests_cpython_pr.yml
+- [x] unit_tests_pr.yml
+- [x] acceptance_tests_cpython_pr.yml
 - [ ] web_tests.yml
-- [x] acme-onboarding-validation.yml
+- [x] acme-onboarding-validation.yml (docs / worked-example paths)
 
 ## Human approval
-- Doc changes: Maya Chen (required)
+- Code: maintainer
+- Docs: Maya Chen
 ```
 
 ---
 
-## Reuse: blank checklist for your next PR
+## Reuse — blank SDLC checklist for *your* first ship
 
-When you start a **new** contribution, duplicate the sections above and reset checkboxes to ☐. Keep citing only paths from this repo:
+Duplicate this file, reset ☑ → ☐, and replace Jordan’s keyword story with your change. Keep citing real paths from `docs/testing-guide.md`:
 
-| Area | Real command (`docs/testing-guide.md`) |
-|------|----------------------------------------|
+| If you change… | Minimum local command |
+|----------------|----------------------|
 | `namespace.py` | `python atest/run.py atest/robot/keywords/keyword_recommendations.robot` |
-| utils recommendations | `python utest/run.py -v utils` + targeted atest |
-| parsing | `python utest/run.py -v parsing` + `atest/robot/parsing/...` |
-| web | `cd src/web && npm test` |
-| format | `invoke format` |
-
-**Worked code example to study (do not re-do):** `src/robot/running/namespace.py` → `_raise_no_keyword_found()` with atest pair under `keywords/keyword_recommendations.robot` (53 passed).
+| `recommendations.py` | `python utest/run.py -v utils` + targeted atest |
+| `parsing/` | `python utest/run.py -v parsing` + `atest/robot/parsing/...` |
+| `src/web/` | `cd src/web && npm test` |
+| Any Python | `invoke format` |
 
 ---
 
 ## Related
 
-- [Onboarding](onboarding.md)
-- [Testing guide](testing-guide.md)
-- [Module guide](module-guide.md)
-- [Architecture](architecture.md)
-- [Documentation change log](doc-change-log.md)
+- [Onboarding](onboarding.md) — worked example  
+- [Architecture](architecture.md) — keyword resolution  
+- [Module guide](module-guide.md) — `namespace.py`  
+- [Testing guide](testing-guide.md) — two-layer atest + CI table  
+- [Documentation change log](doc-change-log.md)  
 - Cursor: `/first-contribution` · `/update-docs` · `@pr-readiness`
