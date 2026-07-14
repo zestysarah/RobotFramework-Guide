@@ -79,6 +79,15 @@ This repo includes a **completed demo first PR** you can study (not re-do):
 python3 atest/run.py atest/robot/keywords/keyword_recommendations.robot
 ```
 
+**Continuous Knowledge Factory (after the first contribution ships):**
+
+| Step | Artifact |
+|------|----------|
+| 1. Engineer fills readiness gate (first contribution) | [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) · [PR readiness template](pr-readiness-template.md) |
+| 2. Run `/update-docs` on `namespace.py` | Impact map in `.cursor/rules/repository-conventions.mdc` |
+| 3. Open **separate** living-docs PR | [CKF review package → PR #6](ckf-pr6-namespace-import-hint-review.md) |
+| 4. Human approval before merge | **Maya Chen** (Phase 1 documentation owner) — no auto-merge |
+
 ---
 
 ## Contribution workflow (four roles)

@@ -4,9 +4,9 @@
 > **Change:** When a keyword is missing and there is no “Did you mean” match, append import-hint guidance.  
 > **Criteria:** [`.cursor/rules/pr-readiness.mdc`](../.cursor/rules/pr-readiness.mdc) · [`.cursor/rules/repository-conventions.mdc`](../.cursor/rules/repository-conventions.mdc) · [`docs/onboarding.md`](onboarding.md)
 
-**GitHub:** [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) (this readiness package)  
+**GitHub:** [PR #5](https://github.com/zestysarah/RobotFramework-Guide/pull/5) (first contribution · this readiness package) → docs sync in [PR #6](https://github.com/zestysarah/RobotFramework-Guide/pull/6)  
 **Code reviewers:** maintainer / pair on `src/robot/running/`  
-**Docs reviewer:** Maya Chen (living docs only — separate approval)
+**Docs reviewer:** Maya Chen (living docs — Continuous Knowledge Factory PR #6)
 
 ---
 
